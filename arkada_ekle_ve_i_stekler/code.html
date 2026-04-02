@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;300;400;500;600;700;800;900&amp;family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-high": "#262a2d",
+                        "on-error": "#690005",
+                        "tertiary-fixed": "#fdd6ff",
+                        "on-secondary-fixed": "#00164f",
+                        "surface-bright": "#363a3d",
+                        "tertiary-container": "#bd29e0",
+                        "on-background": "#e0e3e7",
+                        "on-secondary-fixed-variant": "#28418e",
+                        "tertiary": "#f5aeff",
+                        "secondary-fixed": "#dce1ff",
+                        "surface-container-low": "#181c1f",
+                        "secondary-fixed-dim": "#b6c4ff",
+                        "on-tertiary-fixed-variant": "#790094",
+                        "inverse-primary": "#3f4cda",
+                        "on-error-container": "#ffdad6",
+                        "on-primary": "#000da4",
+                        "on-surface-variant": "#c6c5d7",
+                        "on-secondary": "#092977",
+                        "on-primary-fixed-variant": "#222fc2",
+                        "error-container": "#93000a",
+                        "background": "#101417",
+                        "on-primary-container": "#fffdff",
+                        "surface-container": "#1c2023",
+                        "on-tertiary-container": "#fffdff",
+                        "secondary-container": "#28418e",
+                        "surface-tint": "#bec2ff",
+                        "outline": "#8f8fa0",
+                        "primary-container": "#5865f2",
+                        "primary-fixed": "#e0e0ff",
+                        "on-tertiary-fixed": "#340041",
+                        "on-primary-fixed": "#000569",
+                        "inverse-surface": "#e0e3e7",
+                        "secondary": "#b6c4ff",
+                        "inverse-on-surface": "#2d3134",
+                        "error": "#ffb4ab",
+                        "surface-container-highest": "#313538",
+                        "on-tertiary": "#560069",
+                        "surface": "#101417",
+                        "outline-variant": "#454655",
+                        "on-surface": "#e0e3e7",
+                        "primary-fixed-dim": "#bec2ff",
+                        "on-secondary-container": "#9db2ff",
+                        "surface-variant": "#313538",
+                        "tertiary-fixed-dim": "#f5aeff",
+                        "surface-dim": "#101417",
+                        "surface-container-lowest": "#0b0f11",
+                        "primary": "#bec2ff"
+                    },
+                    fontFamily: {
+                        "headline": ["Be Vietnam Pro"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #101417;
+            color: #e0e3e7;
+            overflow: hidden;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .custom-gradient {
+            background: linear-gradient(135deg, rgba(88, 101, 242, 0.1) 0%, rgba(16, 20, 23, 0) 100%);
+        }
+    </style>
+</head>
+<body class="font-body">
+<div class="flex h-screen overflow-hidden">
+<!-- SideNavBar Component -->
+<nav class="fixed left-0 top-0 h-full flex flex-col z-50 bg-slate-950/50 backdrop-blur-xl h-screen w-20 flex flex-col items-center py-4 shadow-2xl shadow-black/20 font-['Be_Vietnam_Pro'] tracking-tight">
+<div class="mb-4">
+<div class="w-12 h-12 flex items-center justify-center text-[#5865F2] font-black text-2xl bg-slate-800/50 rounded-2xl hover:rounded-xl transition-all duration-300 cursor-pointer group">
+<span class="material-symbols-outlined text-3xl">tv_gen</span>
+</div>
+</div>
+<div class="w-8 h-0.5 bg-slate-800/50 rounded-full mb-4"></div>
+<div class="flex flex-col gap-2 items-center w-full">
+<!-- Active Item: Home (Implicitly mapped to Friends/General flow) -->
+<div class="relative after:content-[''] after:absolute after:-left-4 after:top-1/4 after:h-1/2 after:w-1 after:bg-[#5865F2] after:rounded-r-full bg-[#5865F2] text-white rounded-2xl w-12 h-12 flex items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</div>
+<div class="text-slate-400 hover:text-white transition-all duration-300 rounded-[24px] hover:rounded-2xl bg-slate-800/50 w-12 h-12 flex items-center justify-center cursor-pointer hover:bg-[#5865F2] scale-105 transition-all">
+<span class="material-symbols-outlined" data-icon="sports_esports">sports_esports</span>
+</div>
+<div class="text-slate-400 hover:text-white transition-all duration-300 rounded-[24px] hover:rounded-2xl bg-slate-800/50 w-12 h-12 flex items-center justify-center cursor-pointer hover:bg-[#5865F2] scale-105 transition-all">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+</div>
+<div class="text-slate-400 hover:text-white transition-all duration-300 rounded-[24px] hover:rounded-2xl bg-slate-800/50 w-12 h-12 flex items-center justify-center cursor-pointer hover:bg-[#5865F2] scale-105 transition-all">
+<span class="material-symbols-outlined" data-icon="headphones">headphones</span>
+</div>
+<div class="text-slate-400 hover:text-white transition-all duration-300 rounded-[24px] hover:rounded-2xl bg-slate-800/50 w-12 h-12 flex items-center justify-center cursor-pointer hover:bg-[#5865F2] scale-105 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex flex-col flex-1 ml-20">
+<!-- TopAppBar Component -->
+<header class="flex justify-between items-center w-full px-4 h-14 bg-slate-900/80 backdrop-blur-md border-b border-white/5 z-40 font-['Be_Vietnam_Pro'] font-bold text-lg">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 text-slate-400 pr-4 border-r border-white/10">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="text-white">Arkadaşlar</span>
+</div>
+<nav class="hidden md:flex items-center gap-4">
+<a class="text-slate-400 hover:text-slate-200 transition-colors px-3 py-1 rounded-lg" href="#">Çevrimiçi</a>
+<a class="text-slate-400 hover:text-slate-200 transition-colors px-3 py-1 rounded-lg" href="#">Hepsi</a>
+<a class="text-slate-400 hover:text-slate-200 transition-colors px-3 py-1 rounded-lg" href="#">Bekleyen</a>
+<a class="text-slate-400 hover:text-slate-200 transition-colors px-3 py-1 rounded-lg" href="#">Engellenen</a>
+<button class="bg-[#248046] text-white px-4 py-1 rounded-md text-sm font-semibold hover:bg-[#1a6334] transition-all">Arkadaş Ekle</button>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<input class="bg-surface-container-lowest border-none rounded-lg h-8 text-sm w-48 focus:ring-1 focus:ring-primary focus:w-64 transition-all" placeholder="Ara" type="text"/>
+</div>
+<div class="flex items-center gap-3 text-slate-400">
+<span class="material-symbols-outlined hover:text-slate-200 cursor-pointer" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined hover:text-slate-200 cursor-pointer" data-icon="push_pin">push_pin</span>
+<span class="material-symbols-outlined hover:text-slate-200 cursor-pointer" data-icon="people_alt">people_alt</span>
+<span class="material-symbols-outlined hover:text-slate-200 cursor-pointer" data-icon="help">help</span>
+</div>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<!-- Content Canvas -->
+<div class="flex-1 p-8 overflow-y-auto scrollbar-hide flex flex-col items-center justify-start custom-gradient">
+<div class="w-full max-w-2xl">
+<h1 class="text-2xl font-black font-headline mb-2">ARKADAŞ EKLE</h1>
+<p class="text-on-surface-variant text-sm mb-6">Discord Etiketi kullanarak arkadaş ekleyebilirsin. Büyük/küçük harfe duyarlıdır!</p>
+<div class="relative group">
+<input class="w-full bg-slate-950 border border-black/20 rounded-xl py-4 px-6 text-lg focus:outline-none focus:ring-2 focus:ring-primary-container transition-all placeholder:text-slate-600" placeholder="Bir kullanıcı adını buraya girebilirsin" type="text"/>
+<button class="absolute right-3 top-3 bg-primary-container text-white px-6 py-2 rounded-lg font-bold text-sm disabled:opacity-50 hover:brightness-110 transition-all">
+                                Arkadaşlık İsteği Gönder
+                            </button>
+</div>
+<!-- Empty State Illustration Placeholder -->
+<div class="mt-24 flex flex-col items-center opacity-60">
+<div class="w-64 h-64 bg-surface-container rounded-full flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary-container/20 to-transparent"></div>
+<span class="material-symbols-outlined text-9xl text-primary-container/40" style="font-variation-settings: 'FILL' 1;">person_add</span>
+</div>
+<p class="mt-8 text-slate-500 text-center font-medium">Arkadaş Ekle sayfası, yeni bağlantılar kurman için seni bekliyor.</p>
+</div>
+</div>
+</div>
+<!-- Right Sidebar: Active Now -->
+<aside class="w-80 bg-slate-900/40 border-l border-white/5 p-6 hidden lg:flex flex-col gap-6">
+<h2 class="font-headline font-black text-xl tracking-tighter">Şu An Aktif</h2>
+<div class="flex flex-col gap-4">
+<!-- Friend Item 1 -->
+<div class="p-4 bg-surface-container-low rounded-xl border border-white/5 hover:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-3 mb-3">
+<div class="relative">
+<img alt="Avatar" class="w-8 h-8 rounded-full bg-slate-700" data-alt="minimalist avatar of a person with stylish hair and smiling expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAseVEUADsh-UWGLGuMiTBaQuUVef1ZMUtlo9HLqWIFrptqzXJmhr4Pb4WrizvbX3ruHaml5hFHhCC6pDSk08eCoEQ8yz8a0xGz9xkApDsK5_uV5F4WM1E5mK2XeU7bkJxZcO5Wcctv4JfqQVflkWvQMEGp9OZO5TbcGrKsqAo7X5VooH5onBb0xjFU1VBcXT09eroiyh1nKzSeP5FugEYyu9l28BfgwqXpgeZLZ-wk7sr61m5sH3pjC7xfL8yAy9v65HKy-C2PlejP"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-slate-900 rounded-full"></div>
+</div>
+<div>
+<p class="text-sm font-bold text-white group-hover:text-primary transition-colors">DigitalNomad</p>
+<p class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider">Valorant Oynuyor</p>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-slate-950/50 p-2 rounded-lg border border-white/5">
+<div class="w-10 h-10 bg-slate-800 rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400" data-icon="stadia_controller">stadia_controller</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-[11px] font-bold truncate">Dereceli Maç</p>
+<p class="text-[10px] text-slate-500 truncate">Süre: 42:15</p>
+</div>
+</div>
+</div>
+<!-- Friend Item 2 -->
+<div class="p-4 bg-surface-container-low rounded-xl border border-white/5 hover:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-center gap-3 mb-3">
+<div class="relative">
+<img alt="Avatar" class="w-8 h-8 rounded-full bg-slate-700" data-alt="cute minimalist female avatar with glasses and creative aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAancNnWVRONiRoN72ITQspq1-rzxZTVeb195FLLmTFnDp6IbGbTRYvrG5tLpeAIfic2aUf72xfvhTVqjL-3WBRRLjVbA3fyZllENAeHsE9NAQ2U5UoOkeI5whwCgxuPML5b2x-KbAX16NZJzXrmb0tf_VR9sOVny_RhsVZY8snTWGVq3frKWuQmf9hnHUE9LWafOerj4IXyG8E3i5Ph6cFoRyIZUT8orBM_yrMfvBI3TS-jG0cLPr530peq-RlLlgtdfeDa0PccRB8"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-slate-900 rounded-full"></div>
+</div>
+<div>
+<p class="text-sm font-bold text-white group-hover:text-primary transition-colors">CreativeMoon</p>
+<p class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider">Spotify Dinliyor</p>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-slate-950/50 p-2 rounded-lg border border-white/5">
+<div class="w-10 h-10 bg-slate-800 rounded flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="blurred neon album cover with magenta and cyan lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH1HeAzV4pHoAZLad3JkqsmGJntbx8lRPwdu3BsA21ZDnTSdJXu9lHVZNs7RpJUaiMrz3gTWlIn09knOKSFUiGEtwkWusLHf3lvIaNYbSMtAqsPSDUnBe2JxtdgK-iSaqUmV-BE2ZEzFZCeilbhGBitcpLv8TN03MjXI0OG2fAZZa109bph5JAOTa53vt2VZfjYPxw3pUSYhdASEwMLxQ1HP6AtyxD-yfAhhntY1T8haC-H51-1i6lr-PKDmvuQ_0N1xShwgJKXdFT"/>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-[11px] font-bold truncate">Midnight City</p>
+<p class="text-[10px] text-slate-500 truncate">M83 - Hurry Up, We're Dreaming</p>
+</div>
+</div>
+</div>
+<!-- Friend Item 3 (Idle) -->
+<div class="p-4 bg-surface-container-low/50 rounded-xl border border-white/5 hover:bg-surface-container transition-colors cursor-pointer group opacity-80">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img alt="Avatar" class="w-8 h-8 rounded-full bg-slate-700" data-alt="young man avatar with cool cap and neutral expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLKJ-HvOrl2oNP5hFrs1pJKmSeaHIAoxPXij6k4YFXR5m3XKb47lXDLFLKds-RGVEVdSMaFVJVmHgePIcFwtRrazUx0jlXFFndeoHOY2Eb8HsG7GtV_I_7jF-75dXquRk6Uci9csExoG7daG7oDHmqHg6jt1Td_-JI2y8pIQCmR9w8oo0Fxr6sFDZ_Yefam46vpnA9Es0ubLbvZYKKBiYcb9yAoYLGU5LJbu6WLUiLS2KVc3RNYDXtRZag9wtOoN5mK9y6e21lRyfR"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-yellow-500 border-2 border-slate-900 rounded-full"></div>
+</div>
+<div>
+<p class="text-sm font-bold text-white">CodeWizard</p>
+<p class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider">Boşta</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-auto p-4 bg-primary-container/10 rounded-2xl border border-primary-container/20 flex flex-col items-center gap-2">
+<p class="text-[11px] text-center text-primary-fixed leading-tight font-medium">Hemen arkadaşlarınla sesli sohbete katıl ve günün tadını çıkar!</p>
+<button class="w-full py-2 bg-primary-container hover:bg-primary text-white rounded-lg text-xs font-bold transition-all">Sohbet Başlat</button>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar Component (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 h-16 pb-safe bg-slate-950/95 backdrop-blur-lg border-t border-white/5 md:hidden font-['Be_Vietnam_Pro'] text-[10px] font-semibold">
+<div class="flex flex-col items-center justify-center text-slate-500 hover:text-slate-300 transition-all">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span>Servers</span>
+</div>
+<!-- Active Navigation for current page intent (Friends/Social) -->
+<div class="flex flex-col items-center justify-center text-white bg-[#5865F2]/20 rounded-xl px-4 py-1">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span>Friends</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 hover:text-slate-300 transition-all">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span>Search</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 hover:text-slate-300 transition-all">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span>You</span>
+</div>
+</nav>
+</div>
+</body></html>

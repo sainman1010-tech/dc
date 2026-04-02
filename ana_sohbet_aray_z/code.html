@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dijital Atölye | Sohbet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#e0e3e7",
+              "tertiary-container": "#bd29e0",
+              "primary-fixed": "#e0e0ff",
+              "on-error": "#690005",
+              "on-error-container": "#ffdad6",
+              "surface": "#101417",
+              "surface-container": "#1c2023",
+              "inverse-primary": "#3f4cda",
+              "on-tertiary-fixed": "#340041",
+              "surface-bright": "#363a3d",
+              "on-primary-fixed-variant": "#222fc2",
+              "on-tertiary-fixed-variant": "#790094",
+              "error-container": "#93000a",
+              "on-primary": "#000da4",
+              "tertiary-fixed": "#fdd6ff",
+              "on-primary-fixed": "#000569",
+              "on-surface-variant": "#c6c5d7",
+              "on-tertiary": "#560069",
+              "surface-container-low": "#181c1f",
+              "outline": "#8f8fa0",
+              "on-primary-container": "#fffdff",
+              "secondary-container": "#28418e",
+              "tertiary-fixed-dim": "#f5aeff",
+              "tertiary": "#f5aeff",
+              "on-tertiary-container": "#fffdff",
+              "inverse-on-surface": "#2d3134",
+              "primary-container": "#5865f2",
+              "inverse-surface": "#e0e3e7",
+              "primary": "#bec2ff",
+              "surface-variant": "#313538",
+              "on-secondary-fixed": "#00164f",
+              "secondary": "#b6c4ff",
+              "background": "#101417",
+              "surface-tint": "#bec2ff",
+              "primary-fixed-dim": "#bec2ff",
+              "outline-variant": "#454655",
+              "surface-container-highest": "#313538",
+              "surface-container-lowest": "#0b0f11",
+              "on-background": "#e0e3e7",
+              "surface-dim": "#101417",
+              "surface-container-high": "#262a2d",
+              "on-secondary-container": "#9db2ff",
+              "secondary-fixed": "#dce1ff",
+              "on-secondary": "#092977",
+              "error": "#ffb4ab",
+              "secondary-fixed-dim": "#b6c4ff",
+              "on-secondary-fixed-variant": "#28418e"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .font-be-vietnam-pro { font-family: 'Be Vietnam Pro', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface overflow-hidden h-screen flex">
+<!-- Leftmost Sidebar (Servers) -->
+<nav class="fixed left-0 top-0 h-full z-50 flex flex-col bg-[#0b0e14] h-screen w-20 flex flex-col items-center py-4 font-be-vietnam-pro tracking-wide">
+<!-- Home Icon -->
+<div class="mb-2 group relative">
+<div class="absolute left-0 top-1/4 w-1 h-1/2 bg-white rounded-r-full scale-0 group-hover:scale-100 transition-transform origin-left"></div>
+<div class="bg-slate-900 text-[#5865F2] rounded-2xl w-12 h-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+</div>
+</div>
+<div class="w-8 h-[2px] bg-slate-800 rounded-full mb-2"></div>
+<!-- Server Icons -->
+<div class="flex flex-col gap-2 flex-1 items-center">
+<div class="group relative">
+<div class="absolute left-0 top-1/4 w-1 h-1/2 bg-white rounded-r-full scale-100 origin-left"></div>
+<div class="bg-[#5865F2] text-white rounded-2xl w-12 h-12 flex items-center justify-center hover:rounded-2xl transition-all duration-300 cursor-pointer shadow-lg">
+<span class="material-symbols-outlined">explore</span>
+</div>
+</div>
+<div class="group relative">
+<div class="absolute left-0 top-1/4 w-1 h-1/2 bg-white rounded-r-full scale-0 group-hover:scale-100 transition-transform origin-left"></div>
+<div class="bg-slate-900 text-slate-400 rounded-[50%] w-12 h-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white hover:rounded-2xl transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+</div>
+<div class="group relative">
+<div class="bg-slate-900 text-slate-400 rounded-[50%] w-12 h-12 flex items-center justify-center hover:bg-emerald-500 hover:text-white hover:rounded-2xl transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined">add_circle</span>
+</div>
+</div>
+</div>
+<!-- Footer Server Icons -->
+<div class="mt-auto flex flex-col gap-2 items-center">
+<div class="bg-slate-900 text-emerald-500 rounded-[50%] w-12 h-12 flex items-center justify-center hover:bg-emerald-500 hover:text-white hover:rounded-2xl transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined">download</span>
+</div>
+</div>
+</nav>
+<!-- Secondary Sidebar (Channels) -->
+<aside class="fixed left-20 top-0 h-full z-40 flex flex-col bg-[#11141b] h-screen w-60 border-r border-slate-800/20 font-be-vietnam-pro text-sm">
+<!-- Server Header -->
+<div class="h-12 flex items-center justify-between px-4 hover:bg-slate-800/50 transition-colors cursor-pointer border-b border-slate-800/20">
+<span class="text-slate-100 font-bold">Atölye Topluluğu</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</div>
+<!-- Scrollable Channel List -->
+<div class="flex-1 overflow-y-auto pt-4 pb-2 space-y-6">
+<!-- Text Channels -->
+<div>
+<div class="px-4 mb-2 flex items-center justify-between group">
+<span class="text-[11px] font-bold text-slate-500 tracking-wider">METİN KANALLARI</span>
+<span class="material-symbols-outlined text-slate-500 text-xs cursor-pointer hover:text-slate-200">add</span>
+</div>
+<div class="space-y-[2px]">
+<div class="bg-slate-800 text-slate-100 font-semibold rounded-md mx-2 px-2 py-1 flex items-center group cursor-pointer">
+<span class="material-symbols-outlined text-slate-400 mr-1.5 text-lg">tag</span>
+<span class="flex-1">genel-sohbet</span>
+<span class="material-symbols-outlined text-slate-400 text-sm hidden group-hover:block ml-1">person_add</span>
+<span class="material-symbols-outlined text-slate-400 text-sm hidden group-hover:block ml-1">settings</span>
+</div>
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mx-2 px-2 py-1 flex items-center group cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-slate-500 mr-1.5 text-lg">campaign</span>
+<span class="flex-1">duyurular</span>
+</div>
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mx-2 px-2 py-1 flex items-center group cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-slate-500 mr-1.5 text-lg">folder</span>
+<span class="flex-1">kaynaklar</span>
+</div>
+</div>
+</div>
+<!-- Voice Channels -->
+<div>
+<div class="px-4 mb-2 flex items-center justify-between">
+<span class="text-[11px] font-bold text-slate-500 tracking-wider">SESLİ KANALLAR</span>
+<span class="material-symbols-outlined text-slate-500 text-xs cursor-pointer hover:text-slate-200">add</span>
+</div>
+<div class="space-y-[2px]">
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mx-2 px-2 py-1 flex items-center cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-slate-500 mr-1.5 text-lg">volume_up</span>
+<span class="flex-1">Sesli Oda</span>
+</div>
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mx-2 px-2 py-1 flex items-center cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-slate-500 mr-1.5 text-lg">sports_esports</span>
+<span class="flex-1">Oyun Kanalı</span>
+</div>
+</div>
+</div>
+</div>
+<!-- User Profile Area -->
+<div class="bg-[#0e1117] px-2 py-1.5 flex items-center gap-2">
+<div class="relative flex-shrink-0">
+<img alt="Kullanıcı" class="w-8 h-8 rounded-full" data-alt="Close-up of a smiling young male creator with creative lighting and modern professional aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiyYfZx00n-eF5QAkDD7H_xl1ISwPX9UPzK0Aq0C9Rd6ppYU0niPv6OmWLoXlaw3TaLxE2nPUoNMbGaZie271TYrgMP1Xvul6CzzGMI1PlBKC5_e97xXX71HsXK11x_1NtNwMYhM-6mv5VjpXgDUKH2wrVdSQdbQsy2WRVch6nK0C3QpinLdV0CURQnTi31oiFE1XHYDl_gWq1GZ-9jBDksNwvTk7193v5WqLBAg_G97TJIZAG0alVIO13kUMj7AnZ3s8ltJWTiOO2"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-[#0e1117] rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="text-slate-100 font-bold truncate leading-tight text-xs">Kullanıcı Adı</div>
+<div class="text-slate-500 text-[10px] truncate leading-tight">#0001</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-1 hover:bg-slate-800 rounded transition-colors text-slate-400"><span class="material-symbols-outlined text-lg">mic</span></button>
+<button class="p-1 hover:bg-slate-800 rounded transition-colors text-slate-400"><span class="material-symbols-outlined text-lg">headset</span></button>
+<button class="p-1 hover:bg-slate-800 rounded transition-colors text-slate-400"><span class="material-symbols-outlined text-lg">settings</span></button>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-80 flex flex-1 flex-col h-screen relative bg-surface-container-high">
+<!-- Top Navigation Bar -->
+<header class="absolute top-0 right-0 left-0 flex justify-between items-center px-4 h-12 z-30 bg-slate-800/50 backdrop-blur-md border-b border-slate-800/10 font-be-vietnam-pro text-base font-semibold shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-2xl">tag</span>
+<span class="text-slate-100">genel-sohbet</span>
+<div class="w-px h-6 bg-slate-700 mx-2"></div>
+<span class="text-xs font-normal text-slate-400 truncate max-w-md">Topluluğun ana sohbet alanı ve genel tartışmalar.</span>
+</div>
+<div class="flex items-center gap-4 text-slate-400">
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">notifications</span></button>
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">push_pin</span></button>
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">people</span></button>
+<div class="relative flex items-center">
+<input class="bg-slate-900 border-none rounded h-6 text-xs w-32 focus:ring-0 text-slate-200" placeholder="Ara" type="text"/>
+<span class="material-symbols-outlined absolute right-1 text-sm">search</span>
+</div>
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">help</span></button>
+</div>
+</header>
+<!-- Message List -->
+<div class="mt-12 flex-1 overflow-y-auto px-4 py-6 space-y-6">
+<!-- Welcome Info -->
+<div class="mb-10">
+<div class="w-16 h-16 bg-slate-800 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-4xl text-slate-400">tag</span>
+</div>
+<h1 class="text-3xl font-bold font-be-vietnam-pro text-white mb-1">#genel-sohbet kanalına hoş geldiniz!</h1>
+<p class="text-slate-400">Burası #genel-sohbet kanalının başlangıcıdır.</p>
+</div>
+<!-- Messages -->
+<!-- Standard Message -->
+<div class="group flex gap-4 hover:bg-slate-800/30 -mx-4 px-4 py-2 transition-colors relative">
+<img alt="Yönetici" class="w-10 h-10 rounded-full mt-1 flex-shrink-0" data-alt="Close-up portrait of a tech professional man in casual attire with modern studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU3Wn1Qax4MiVToDe0-ot4cBpib9KoHyI7dO8Zork6af7OiUv_oW7uTXzaPzkoalVyJpnEAc8D6wK6ndq6abanIYz7Pgc2Pv71AWrvUHoUXmoNqweUsqZ6vrk6kTHwYcB9m34pVceWCXBSvilVKeamvwfXigk4cHj8sNyNYvu3v7V3gDwxa-molybYDJuz-CosQ7SBemTCYJ8TWXdmADzfVID2WA7s3zXwGsaTCEGE0bWauxfrbylhqoGcvncOJJbZLr-hkYHcn_r1"/>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-semibold text-tertiary hover:underline cursor-pointer">Arda G.</span>
+<span class="bg-[#5865F2] text-[10px] text-white px-1.5 py-0.5 rounded font-bold uppercase">BOT</span>
+<span class="text-xs text-slate-500">Bugün 14:32</span>
+</div>
+<div class="text-slate-200 leading-relaxed">Yeni bir topluluk üyesi aramıza katıldı! Merhaba @YeniKullanıcı</div>
+</div>
+<!-- Message Actions Hover -->
+<div class="absolute right-4 -top-4 opacity-0 group-hover:opacity-100 transition-opacity bg-slate-900 border border-slate-700 rounded-md p-1 shadow-xl flex gap-1">
+<button class="p-1 hover:bg-slate-700 rounded text-slate-300"><span class="material-symbols-outlined text-sm">add_reaction</span></button>
+<button class="p-1 hover:bg-slate-700 rounded text-slate-300"><span class="material-symbols-outlined text-sm">reply</span></button>
+<button class="p-1 hover:bg-slate-700 rounded text-slate-300"><span class="material-symbols-outlined text-sm">edit</span></button>
+</div>
+</div>
+<!-- Reply Type Message -->
+<div class="flex flex-col group -mx-4 px-4 py-1 hover:bg-slate-800/30 transition-colors">
+<div class="flex items-center gap-1 ml-10 mb-1 opacity-60">
+<div class="w-8 h-2 border-l-2 border-t-2 border-slate-600 rounded-tl-md ml-2"></div>
+<img alt="" class="w-4 h-4 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjlkReByVoVR1UOY6Ck-uTHBret5FI93TZPIolr5abBAeB9WfOWLALVVwfLaYRPIEU-4-MEV2XlXXug8WyVu4kiAcmSV9HSakrFFVc6nnS9wf9xr8_1Cyx3_hRzFg168C0dmA6PnRErIEtFuNQTroyIJHA8rVKOT6M5ufo74RgzMBWwtkQIotqFIcLLW21OZsEWEupsVtlW-nVwWGLBeoykwtseNWorhH87Dc4rah8HPq3eF40mbk3MkKCg2p42Stah4vXWNdNKyqC"/>
+<span class="text-xs text-slate-400 font-medium hover:underline cursor-pointer">Arda G.</span>
+<span class="text-xs text-slate-500 truncate italic">Yeni bir topluluk üyesi aramıza katıldı!</span>
+</div>
+<div class="flex gap-4 relative">
+<img alt="Üye" class="w-10 h-10 rounded-full mt-1 flex-shrink-0" data-alt="Professional female creative portrait with neutral background and soft warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1KJ3epZq8vtXkqqRZwLnzl4eyWq2Lhn-CpmufNDlslVC0kfprHe5aFr59t0Mtrtm_jIcUmFZGywu5nHh3AmgnLbT_K0fj-dHARIowx9EAcqDQgjrIegqIwD_P3CqbXmEj5WSQh6qhamPlBvXCbTsc8Tho2Pdkoa9ezyWHuKrfsTylTWV4sgZzPoaf2LmnPxZHMyFfCgkhx5fP_gne-bVa8QAfXdu3q4hx3_nuZrSKjdw16kwu_vcJwYk3T4ihTZ0cg6MMafSr5cSI"/>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-semibold text-white hover:underline cursor-pointer">Deniz Yıldız</span>
+<span class="text-xs text-slate-500">Bugün 14:35</span>
+</div>
+<div class="text-slate-200 leading-relaxed">Hoş bulduk! Harika bir ortam olmuş burası. Tasarımlar şimdiden çok etkileyici görünüyor.</div>
+</div>
+</div>
+</div>
+<!-- Image/Content Message -->
+<div class="group flex gap-4 hover:bg-slate-800/30 -mx-4 px-4 py-2 transition-colors">
+<img alt="Tasarımcı" class="w-10 h-10 rounded-full mt-1 flex-shrink-0" data-alt="Portrait of a young creative professional man in a clean studio setting with daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV0zyoROncd8BgskMS3c2B0MrgRgdy7RZpbSu2FPNeBcpgbHH10qdd5IW1r2jOpD5AtM7NqmfduikISUnFqmUz8LPC4Ja-r7U4Eyg0cIwKrGr8e7R1tkbRtBhDFU9K_PMoVihHhhlSnomcPmc-8UI4DnTIqSYl1mihlWce74qno9-GgAuNgm3397ApU-qsSlhCAZ0cPMtRK2BVCat-qOJo50pH49_hpVJoS7aoRd6pqEe2E9nWQibnAMitKdCE6z2Mzbu8Eaeu5yUc"/>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-semibold text-emerald-400 hover:underline cursor-pointer">Selin Kaya</span>
+<span class="text-xs text-slate-500">Bugün 15:10</span>
+</div>
+<div class="text-slate-200 mb-3">Yeni tasarım prototipimiz bitti. Geri bildirimlerinizi bekliyorum!</div>
+<div class="max-w-xl rounded-xl overflow-hidden border border-slate-800 shadow-2xl">
+<img alt="Design Preview" class="w-full object-cover aspect-video hover:scale-105 transition-transform duration-500 cursor-zoom-in" data-alt="High-end 3D abstract digital art with vibrant neon blues and magentas, glass textures and futuristic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJwpSKwD74JX4ELybVOhOwSPaQ-pRZUU7R6E0qVKFWL4C138bCpCyhEpObZok0pJbVDUr3N4K8ONVOFU_fGFXeEAamumdMrlvpI2SNCEXB-uL4QtHPjN-SUGgexypX9KZDqEmhzcNdukwDgRGPQkC14zbRqgL3C9fkZG8NlsdNGs4H4rwoA0pL95k4gU0Y0bH0i7fBs6-6D7vMZfMNV8eOmH65ISmNdYckpNn-LSuw3n3Befm-Ux10TB5p3GHn5NCx_Fd1ux6W2zuU"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Message Input -->
+<footer class="px-4 pb-6 bg-surface-container-high">
+<div class="relative flex items-center bg-slate-800/50 rounded-xl px-4 py-2 group focus-within:shadow-lg transition-all border border-slate-700/30">
+<button class="text-slate-400 hover:text-slate-100 p-1"><span class="material-symbols-outlined">add_circle</span></button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-slate-200 text-sm placeholder:text-slate-500 py-2" placeholder="#genel-sohbet kanalına mesaj gönder" type="text"/>
+<div class="flex items-center gap-3 text-slate-400">
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">redeem</span></button>
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">gif_box</span></button>
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">sentiment_satisfied</span></button>
+</div>
+</div>
+</footer>
+</main>
+<!-- Right Sidebar (Members) -->
+<aside class="w-60 bg-[#11141b] border-l border-slate-800/20 flex flex-col h-screen overflow-y-auto pt-4 font-be-vietnam-pro">
+<!-- Role Category: Yönetici -->
+<div class="px-4 mb-4">
+<h3 class="text-[11px] font-bold text-slate-500 tracking-wider mb-2 uppercase">YÖNETİCİ — 1</h3>
+<div class="flex items-center gap-3 p-1.5 hover:bg-slate-800/50 rounded-md cursor-pointer transition-colors group">
+<div class="relative">
+<img alt="Yönetici" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAX4fui4IGsy_bpBQtYo8lQ8La6L_ZjSRrcXaikUzsfFjv17XQail7CTMiP-Vz9b85BwuWjyGZDABb-GD1-l1Y5luSl3LptdljGeb7dotkOjVw4XTUJWUiTeCHDqHs8waW25NEevZlTLS4tRDzftdfJiEYEE8yf6kGQrgKz7zpExcrXSB0u61WU_mlocUIUkkOxMvytu5hWUtmBiM233V9sSxrXm6brGaTIAaiUxY1_4rWQwhqLC82W131qkLqahSxGu_ej69kLBFY"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-red-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<div class="min-w-0">
+<div class="text-tertiary-container font-medium truncate text-sm">Arda G.</div>
+<div class="text-[10px] text-slate-500 truncate">Sistem Mimarı</div>
+</div>
+</div>
+</div>
+<!-- Role Category: Çevrimiçi -->
+<div class="px-4 mb-4">
+<h3 class="text-[11px] font-bold text-slate-500 tracking-wider mb-2 uppercase">ÇEVRİMİÇİ — 5</h3>
+<div class="space-y-1">
+<div class="flex items-center gap-3 p-1.5 hover:bg-slate-800/50 rounded-md cursor-pointer transition-colors">
+<div class="relative">
+<img alt="Üye" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC13k6RvnHI64ZWEG5Nq_z43bSxdv3nOd4rMNhdCHJPjcl7HhvOOwqMsSQdk84ldPb66-82vZJxA1X4AvsLUMBMyWFVvaPbaAtRusQqax48nsioi2evmdsRc6rvh3NUL4HH-BPlQqBnGbZdvXhsxNV5g-uL2y9Qza5COQdtb67OmB1rLN6DLGRcbyLIFv0PjkpLdbMxtBUCLUkdS_IANdXaQf74dOWaz0Uxm9kRPU7ubhXoQkIUGD1GmA3STIHk3CZFB-v_cXgGmbt4"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<span class="text-slate-300 font-medium truncate text-sm">Deniz Yıldız</span>
+</div>
+<div class="flex items-center gap-3 p-1.5 hover:bg-slate-800/50 rounded-md cursor-pointer transition-colors">
+<div class="relative">
+<img alt="Üye" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlN7FzuWE3Y0-d0AowSHaFBHUgCCrCkA2_yTX-v1OnUhCzqq5vPge6TXXDiL2XOcPtgoHu69ctTV9gSt0AS-HyIGvev-GtE3nZvvTvOLsus-IF1T16Z1IxBgyjqcJFZXSK2N9wkYmEkjqEsZcUQTdeF7W5a8UfzDnQtYesBH5y09YC9Wggu1S5YNiNwRp5Y38rKYFFfc6Vh1Zv6w11ldiggMeiWeFukeNfWts5KmALeVHbXjBvZLyufYLsHu6tNthxmarmu_8XTq-S"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<span class="text-emerald-400 font-medium truncate text-sm">Selin Kaya</span>
+</div>
+<div class="flex items-center gap-3 p-1.5 hover:bg-slate-800/50 rounded-md cursor-pointer transition-colors opacity-60">
+<div class="relative">
+<div class="w-8 h-8 bg-slate-700 rounded-full flex items-center justify-center text-xs text-white">MK</div>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-yellow-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<span class="text-slate-300 font-medium truncate text-sm">Mert Korkmaz</span>
+</div>
+</div>
+</div>
+<!-- Role Category: Çevrimdışı -->
+<div class="px-4">
+<h3 class="text-[11px] font-bold text-slate-500 tracking-wider mb-2 uppercase">ÇEVRİMDİŞI — 12</h3>
+<div class="space-y-1 opacity-40 grayscale">
+<div class="flex items-center gap-3 p-1.5 hover:bg-slate-800/50 rounded-md cursor-pointer transition-colors">
+<div class="w-8 h-8 bg-slate-800 rounded-full"></div>
+<span class="text-slate-400 font-medium truncate text-sm">Kullanıcı 1</span>
+</div>
+<div class="flex items-center gap-3 p-1.5 hover:bg-slate-800/50 rounded-md cursor-pointer transition-colors">
+<div class="w-8 h-8 bg-slate-800 rounded-full"></div>
+<span class="text-slate-400 font-medium truncate text-sm">Kullanıcı 2</span>
+</div>
+</div>
+</div>
+</aside>
+</body></html>

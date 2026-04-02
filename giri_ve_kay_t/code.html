@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dijital Atölye - Giriş Yap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;300;400;500;600;700;800;900&amp;family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed": "#fdd6ff",
+              "surface-container-low": "#181c1f",
+              "surface-container-high": "#262a2d",
+              "inverse-surface": "#e0e3e7",
+              "error-container": "#93000a",
+              "on-error": "#690005",
+              "surface-container-highest": "#313538",
+              "primary-fixed-dim": "#bec2ff",
+              "on-primary-fixed": "#000569",
+              "on-secondary-fixed": "#00164f",
+              "tertiary-fixed-dim": "#f5aeff",
+              "on-primary": "#000da4",
+              "on-tertiary-container": "#fffdff",
+              "tertiary-container": "#bd29e0",
+              "outline": "#8f8fa0",
+              "surface": "#101417",
+              "surface-container": "#1c2023",
+              "on-tertiary-fixed-variant": "#790094",
+              "on-secondary-container": "#9db2ff",
+              "inverse-primary": "#3f4cda",
+              "tertiary": "#f5aeff",
+              "surface-tint": "#bec2ff",
+              "on-secondary-fixed-variant": "#28418e",
+              "background": "#101417",
+              "primary-fixed": "#e0e0ff",
+              "error": "#ffb4ab",
+              "surface-variant": "#313538",
+              "primary": "#bec2ff",
+              "on-tertiary": "#560069",
+              "surface-bright": "#363a3d",
+              "on-surface-variant": "#c6c5d7",
+              "secondary-container": "#28418e",
+              "on-surface": "#e0e3e7",
+              "on-primary-fixed-variant": "#222fc2",
+              "surface-container-lowest": "#0b0f11",
+              "on-error-container": "#ffdad6",
+              "secondary-fixed": "#dce1ff",
+              "secondary-fixed-dim": "#b6c4ff",
+              "secondary": "#b6c4ff",
+              "on-secondary": "#092977",
+              "on-background": "#e0e3e7",
+              "inverse-on-surface": "#2d3134",
+              "outline-variant": "#454655",
+              "surface-dim": "#101417",
+              "on-tertiary-fixed": "#340041",
+              "primary-container": "#5865f2",
+              "on-primary-container": "#fffdff"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.nexus-bg {
+    background-image: linear-gradient(rgba(16, 20, 23, 0.7), rgba(16, 20, 23, 0.9)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuAsvAohS6usFJRwELmSCtqcqehWNXOcMazKRzOXkPLeFePIG529QCyucgxADRbKt4WPPGJnnOQ_VlY6bZjpywlpgEKvf25zVRJIEB5f5xfMlmiXjTb-sjMxjDWyJ0rEcmHkkG8Y7edJaMsog_TRmJNcnJ_qSBg4mw7GCpQBUIURqqwxsWkwb1P1FMEIgyF42DobrtkTJFuroNzkSn1nzmgpnIIa4Zi_KRIt2jfjjDg7Z5PXxK2eNqpPMhJS0k2zZOL3qa-YNHYS3aEe);
+    background-size: cover;
+    background-position: center
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen flex items-center justify-center relative overflow-hidden">
+<!-- Abstract Nexus Slate Background -->
+<div class="fixed inset-0 z-0 nexus-bg" data-alt="abstract digital art showing dark slate flowing geometric shapes with glowing blue lines and atmospheric soft neon particles"></div>
+<!-- Main Content Canvas -->
+<main class="relative z-10 w-full max-w-[800px] mx-4">
+<div class="bg-surface-container flex flex-col md:flex-row rounded-xl shadow-2xl overflow-hidden backdrop-blur-sm border border-outline-variant/10">
+<!-- Left Side: Login Form -->
+<div class="flex-1 p-8 lg:p-10 flex flex-col justify-center">
+<header class="mb-8 text-center md:text-left">
+<h1 class="font-headline text-2xl font-bold text-on-surface tracking-tight mb-2">Tekrar hoş geldin!</h1>
+<p class="text-on-surface-variant text-sm">Seni tekrar görmek harika!</p>
+</header>
+<form class="space-y-6">
+<!-- Email Input -->
+<div class="space-y-2">
+<label class="block font-headline text-xs font-bold text-on-surface-variant uppercase tracking-widest" for="email">E-POSTA VEYA TELEFON NUMARASI</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-md py-2.5 px-4 text-on-surface focus:ring-2 focus:ring-primary-container transition-all outline-none" id="email" required="" type="text"/>
+</div>
+<!-- Password Input -->
+<div class="space-y-2">
+<label class="block font-headline text-xs font-bold text-on-surface-variant uppercase tracking-widest" for="password">ŞİFRE</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-md py-2.5 px-4 text-on-surface focus:ring-2 focus:ring-primary-container transition-all outline-none" id="password" required="" type="password"/>
+<a class="inline-block text-sm text-primary hover:underline mt-1 font-medium" href="#">Şifreni mi unuttun?</a>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-primary-container hover:bg-[#4752c4] text-on-primary-container font-headline font-semibold py-3 rounded-md transition-all duration-200 shadow-lg active:scale-[0.98]" type="submit">
+                        Giriş Yap
+                    </button>
+<!-- Footer Link -->
+<div class="text-sm">
+<span class="text-on-surface-variant">Hesabın mı yok?</span>
+<a class="text-primary hover:underline font-medium ml-1" href="#">Kaydol</a>
+</div>
+</form>
+</div>
+<!-- Right Side: Visual/QR Code (Discord Style) -->
+<div class="hidden md:flex w-72 bg-surface-container-high p-8 flex-col items-center justify-center text-center space-y-6">
+<div class="relative p-2 bg-white rounded-lg shadow-inner">
+<img alt="QR Kod Girişi" class="w-40 h-40" data-alt="minimalist clean qr code for quick login integration on a white background with rounded corners" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQObZPh7_IeL9erQ93lbBx6LkMsJBjTVe4wikoPfyRy3aS3JzarhSXO578OWFu5Y8nM-RDlZlbEq3phOUuH10QDcnNHrT-Kdij8rlFPZYF32RGcuIcGMqORYkRMFSfwvfxNehveqnOGw7OPLG9prPReRpsCbOVPaBDC0cf8dErgeorr4UUju3Aadb3HopiA43NthGJgv7UA-ANcX2cHBkjpn8QaYiPEnl_Qho5gDFqhKSFB6z-4ZBRoaSFlOZY_9ZYSV3R7ka6dCec"/>
+</div>
+<div class="space-y-2">
+<h2 class="font-headline text-xl font-bold text-on-surface">QR Kod ile Giriş Yap</h2>
+<p class="text-on-surface-variant text-sm px-4">
+<strong>Dijital Atölye</strong> mobil uygulaması ile anında giriş yapmak için bu kodu tara.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Secondary Info Layer -->
+<div class="mt-6 flex justify-between items-center px-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="shield">shield</span>
+<span class="text-xs text-on-surface-variant font-medium">Güvenli Bağlantı Aktif</span>
+</div>
+<div class="flex gap-4">
+<a class="text-xs text-on-surface-variant hover:text-on-surface transition-colors" href="#">Destek</a>
+<a class="text-xs text-on-surface-variant hover:text-on-surface transition-colors" href="#">Gizlilik</a>
+</div>
+</div>
+</main>
+<!-- Floating Background Elements for Depth -->
+<div class="absolute -top-24 -left-24 w-96 h-96 bg-primary-container/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute -bottom-24 -right-24 w-96 h-96 bg-tertiary-container/10 rounded-full blur-[120px] pointer-events-none"></div>
+</body></html>

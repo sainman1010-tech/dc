@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-panel {
+            background: rgba(49, 53, 56, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(143, 143, 160, 0.1);
+        }
+        .nitro-gradient-text {
+            background: linear-gradient(90deg, #ff73fa, #5865f2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nitro-card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -20px rgba(88, 101, 242, 0.3);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed": "#fdd6ff",
+                        "surface-container-low": "#181c1f",
+                        "surface-container-high": "#262a2d",
+                        "inverse-surface": "#e0e3e7",
+                        "error-container": "#93000a",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#313538",
+                        "primary-fixed-dim": "#bec2ff",
+                        "on-primary-fixed": "#000569",
+                        "on-secondary-fixed": "#00164f",
+                        "tertiary-fixed-dim": "#f5aeff",
+                        "on-primary": "#000da4",
+                        "on-tertiary-container": "#fffdff",
+                        "tertiary-container": "#bd29e0",
+                        "outline": "#8f8fa0",
+                        "surface": "#101417",
+                        "surface-container": "#1c2023",
+                        "on-tertiary-fixed-variant": "#790094",
+                        "on-secondary-container": "#9db2ff",
+                        "inverse-primary": "#3f4cda",
+                        "tertiary": "#f5aeff",
+                        "surface-tint": "#bec2ff",
+                        "on-secondary-fixed-variant": "#28418e",
+                        "background": "#101417",
+                        "primary-fixed": "#e0e0ff",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#313538",
+                        "primary": "#bec2ff",
+                        "on-tertiary": "#560069",
+                        "surface-bright": "#363a3d",
+                        "on-surface-variant": "#c6c5d7",
+                        "secondary-container": "#28418e",
+                        "on-surface": "#e0e3e7",
+                        "on-primary-fixed-variant": "#222fc2",
+                        "surface-container-lowest": "#0b0f11",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#dce1ff",
+                        "secondary-fixed-dim": "#b6c4ff",
+                        "secondary": "#b6c4ff",
+                        "on-secondary": "#092977",
+                        "on-background": "#e0e3e7",
+                        "inverse-on-surface": "#2d3134",
+                        "outline-variant": "#454655",
+                        "surface-dim": "#101417",
+                        "on-tertiary-fixed": "#340041",
+                        "primary-container": "#5865f2",
+                        "on-primary-container": "#fffdff"
+                    },
+                    fontFamily: {
+                        "headline": ["Be Vietnam Pro"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-white">
+<!-- Primary SideNavBar (Left Docked) -->
+<aside class="fixed left-0 top-0 h-full z-50 flex flex-col bg-[#0b0e14] w-20 items-center py-4 space-y-4">
+<div class="w-12 h-12 flex items-center justify-center bg-[#5865F2] text-white rounded-2xl transition-transform duration-200 scale-105 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+</div>
+<div class="w-8 h-[2px] bg-surface-container-high rounded-full"></div>
+<div class="flex flex-col space-y-3 w-full items-center">
+<div class="group relative">
+<div class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 w-12 h-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white cursor-pointer">
+<span class="material-symbols-outlined">explore</span>
+</div>
+</div>
+<div class="group relative">
+<div class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 w-12 h-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white cursor-pointer">
+<span class="material-symbols-outlined">add_circle</span>
+</div>
+</div>
+<div class="group relative">
+<div class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 w-12 h-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white cursor-pointer">
+<span class="material-symbols-outlined">download</span>
+</div>
+</div>
+</div>
+<div class="mt-auto flex flex-col space-y-4 w-full items-center">
+<div class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 w-12 h-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white cursor-pointer">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-transparent hover:border-[#5865F2] transition-all cursor-pointer">
+<img alt="Kullanıcı Profili" class="w-full h-full object-cover" data-alt="Modern minimalist 3D avatar profile picture of a young professional with soft studio lighting and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhW4KjXYQ12sJgrN5Q0XVdnYm5ublDWNHWkE0IBAGRPtQT3jKluxSmsAWXY2mJjRT6TFM6PDYp1mB8dKwP3-QDGoXGID0jDxI8cen1Mx6hNcED5gqEYtauK7nCZYDyFh387HJpwz5xI1QCElPPvw8ajEVq5QhqcaT2Cliy3LrmqJMBa4uZeOc8viaqBZWH9W3SoUF3P8GEIrbsxnOgu7D0z1aIL0Na5c2v-J0_2KQWwa3ykbOuuaDtaoVaBZ3BHxq_tRDxtRVsBq63"/>
+</div>
+</div>
+</aside>
+<!-- Secondary Sidebar (Navigation & Channels) -->
+<nav class="fixed left-20 top-0 h-full z-40 flex flex-col bg-[#11141b] w-60 border-r border-slate-800/20">
+<div class="text-slate-100 font-bold px-4 py-5 font-headline tracking-wide flex items-center justify-between">
+<span>Dijital Atölye</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">expand_more</span>
+</div>
+<div class="flex-1 overflow-y-auto pt-2">
+<div class="px-2 mb-6">
+<div class="bg-slate-800 text-slate-100 font-semibold rounded-md flex items-center px-3 py-2 cursor-pointer transition-all duration-200">
+<span class="material-symbols-outlined mr-3 text-lg" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="font-headline text-sm tracking-wide">Nitro</span>
+</div>
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mt-1 px-3 py-2 cursor-pointer flex items-center transition-all duration-200">
+<span class="material-symbols-outlined mr-3 text-lg">shopping_bag</span>
+<span class="font-headline text-sm tracking-wide">Mağaza</span>
+</div>
+</div>
+<div class="px-4 mb-2 flex items-center justify-between">
+<span class="text-[11px] font-bold text-slate-500 uppercase tracking-widest">Metin Kanalları</span>
+<span class="material-symbols-outlined text-slate-500 text-xs cursor-pointer hover:text-slate-300">add</span>
+</div>
+<div class="space-y-0.5 mb-6">
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mx-2 px-2 py-1.5 cursor-pointer flex items-center group">
+<span class="material-symbols-outlined mr-2 text-xl opacity-60">tag</span>
+<span class="font-body text-sm">genel-sohbet</span>
+</div>
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mx-2 px-2 py-1.5 cursor-pointer flex items-center group">
+<span class="material-symbols-outlined mr-2 text-xl opacity-60">campaign</span>
+<span class="font-body text-sm">duyurular</span>
+</div>
+<div class="text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md mx-2 px-2 py-1.5 cursor-pointer flex items-center group">
+<span class="material-symbols-outlined mr-2 text-xl opacity-60">folder</span>
+<span class="font-body text-sm">kaynaklar</span>
+</div>
+</div>
+</div>
+<!-- Footer Profile Area -->
+<div class="bg-slate-950/40 p-2 flex items-center space-x-2">
+<div class="relative">
+<img class="w-8 h-8 rounded-full" data-alt="Close up portrait of a young man smiling with warm cinematic lighting and blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzOMI5p61H2fUG74Yru0p3QLdgknL58Q5L-9V-0A2c1vZfhA_j94DYQ_1foohhEqcZR9xgGu8MrL9sK0QCjluqogSgIfHaeZsruy87jtM7W_8GALJaXJEnYDGfVFyWdnB3xL6GSDYINWCdlU2emEkCJ9sk044m7ZyDt2qzo5w3s0r_bbMBXYtsLuY-EvHIBNf2skIyxBRJ6j0j67WvQRrtzSKbN2P7mpd5zhPK2REpB22IiVnPh5CoqFhq824J3T3mcniy_bUaSnZo"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="text-xs font-bold text-slate-100 truncate">AlexDesign</div>
+<div class="text-[10px] text-slate-400 truncate">#0001</div>
+</div>
+<div class="flex items-center space-x-1 text-slate-400">
+<span class="material-symbols-outlined text-lg cursor-pointer hover:text-slate-200">mic</span>
+<span class="material-symbols-outlined text-lg cursor-pointer hover:text-slate-200">headset</span>
+<span class="material-symbols-outlined text-lg cursor-pointer hover:text-slate-200">settings</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="absolute top-0 right-0 left-80 min-h-screen bg-surface">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 w-full h-12 flex items-center justify-between px-4 bg-slate-800/50 backdrop-blur-md border-b border-slate-800/10 z-30">
+<div class="flex items-center space-x-2 text-slate-100 font-headline font-bold">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="text-lg">Nitro</span>
+</div>
+<div class="flex items-center space-x-4">
+<div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-400">
+<a class="hover:text-slate-100 transition-colors" href="#">Hediyelerim</a>
+<a class="hover:text-slate-100 transition-colors" href="#">Faturalandırma</a>
+</div>
+<div class="h-6 w-[1px] bg-slate-700 mx-2"></div>
+<div class="flex items-center space-x-3 text-slate-400">
+<span class="material-symbols-outlined cursor-pointer hover:text-slate-100">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-slate-100">help</span>
+<div class="bg-surface-container-highest px-2 py-1 rounded-md flex items-center space-x-2 cursor-pointer group">
+<span class="material-symbols-outlined text-sm">search</span>
+<span class="text-xs text-slate-500 group-hover:text-slate-400">Ara</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Nitro Content -->
+<div class="p-8 max-w-6xl mx-auto">
+<!-- Hero Section -->
+<section class="relative rounded-3xl overflow-hidden mb-12 h-[400px] flex items-center px-12 group">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="Abstract vibrant explosion of purple and blue cosmic energy with flowing particles and ethereal lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGKfpDZn5exPmlLrXifgm4pZj8nOOIegrmTpj-fDo44ZP0AtP85AuZxwIPH92-qrNKZoHwQ4BnmPSkfM6SORebRDMoe3nziIcnsA6gIi87VKbJdLMBM8lqO8dFl4oQiODzoftAyKQkyD1kv9z-2BOSuNIXwn6TWygRfA-ukgaFiW1pcZnWFZou0EY1eSbe61SXkhAa-w9I8jcK-43k8ExGEohuGmtSRbg7VmAZU3mxwa3H8GmuWFrkUBj77pV3VLMqn0VJ1Lts4Gib"/>
+</div>
+<div class="relative z-20 max-w-lg">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container/20 text-primary-container text-xs font-bold mb-6 border border-primary-container/30">
+<span class="material-symbols-outlined text-sm mr-2" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                        SINIRSIZ POTANSİYEL
+                    </div>
+<h1 class="text-5xl font-headline font-extrabold text-white mb-6 leading-tight">
+                        Discord Deneyimini <span class="nitro-gradient-text">Nitro</span> ile Arşa Çıkar.
+                    </h1>
+<p class="text-slate-300 text-lg mb-8 leading-relaxed">
+                        Daha büyük dosyalar, özel emojiler, 4K yayınlar ve sunucuna özel takviyelerle farkını ortaya koy.
+                    </p>
+<div class="flex items-center space-x-4">
+<button class="bg-primary-container hover:bg-on-primary-fixed-variant text-white px-8 py-3 rounded-xl font-bold transition-all shadow-lg shadow-primary-container/20">
+                            Hemen Başla
+                        </button>
+<button class="bg-surface-container-highest hover:bg-surface-bright text-slate-200 px-8 py-3 rounded-xl font-bold transition-all border border-outline-variant/30">
+                            Hediye Et
+                        </button>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+<!-- Large File Upload -->
+<div class="glass-panel p-8 rounded-3xl nitro-card-hover transition-all duration-300 flex flex-col h-64 overflow-hidden relative group">
+<span class="material-symbols-outlined text-4xl text-blue-400 mb-4" style="font-variation-settings: 'FILL' 1;">cloud_upload</span>
+<h3 class="text-xl font-bold text-white mb-2">Devasa Dosya Yükleme</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        500MB'a kadar dosya paylaşımı ile projelerini, videolarını ve yüksek çözünürlüklü görsellerini saniyeler içinde gönder.
+                    </p>
+<div class="absolute -bottom-4 -right-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl">upload_file</span>
+</div>
+</div>
+<!-- Custom Emojis -->
+<div class="glass-panel p-8 rounded-3xl nitro-card-hover transition-all duration-300 flex flex-col h-64 overflow-hidden relative group">
+<span class="material-symbols-outlined text-4xl text-amber-400 mb-4" style="font-variation-settings: 'FILL' 1;">add_reaction</span>
+<h3 class="text-xl font-bold text-white mb-2">Özel ve Hareketli Emojiler</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        Her sunucudaki favori emojilerini her yerde kullan. Hareketli emojilerle tepkilerini canlandır.
+                    </p>
+<div class="absolute -bottom-4 -right-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl">mood</span>
+</div>
+</div>
+<!-- HD Streaming -->
+<div class="glass-panel p-8 rounded-3xl nitro-card-hover transition-all duration-300 flex flex-col h-64 overflow-hidden relative group">
+<span class="material-symbols-outlined text-4xl text-emerald-400 mb-4" style="font-variation-settings: 'FILL' 1;">4k</span>
+<h3 class="text-xl font-bold text-white mb-2">Kristal Netliğinde Yayın</h3>
+<p class="text-slate-400 text-sm leading-relaxed">
+                        4K 60FPS yayın kalitesiyle oyunlarını ve ekranını arkadaşlarına en yüksek detayda sun.
+                    </p>
+<div class="absolute -bottom-4 -right-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl">monitor</span>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<div class="text-center mb-12">
+<h2 class="text-3xl font-headline font-bold text-white mb-4">Sana Uygun Planı Seç</h2>
+<div class="flex items-center justify-center space-x-2 text-slate-400 text-sm">
+<span>Aylık</span>
+<div class="w-12 h-6 bg-primary-container rounded-full relative cursor-pointer">
+<div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
+</div>
+<span class="text-slate-100 font-bold">Yıllık</span>
+<span class="text-emerald-400 font-bold bg-emerald-400/10 px-2 py-0.5 rounded text-xs">%16 Tasarruf</span>
+</div>
+</div>
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20 max-w-4xl mx-auto">
+<!-- Nitro Basic -->
+<div class="bg-surface-container border border-outline-variant/20 rounded-3xl p-8 flex flex-col">
+<div class="mb-8">
+<h3 class="text-2xl font-bold text-white mb-1">Nitro Basic</h3>
+<p class="text-slate-400 text-sm">Temel avantajlar, uygun fiyat.</p>
+</div>
+<div class="text-4xl font-extrabold text-white mb-8">26,99 TL <span class="text-lg text-slate-500 font-normal">/ Ay</span></div>
+<ul class="space-y-4 mb-10 flex-1">
+<li class="flex items-center text-slate-300 text-sm">
+<span class="material-symbols-outlined text-emerald-500 mr-3 text-lg">check_circle</span>
+                            50MB Yükleme Boyutu
+                        </li>
+<li class="flex items-center text-slate-300 text-sm">
+<span class="material-symbols-outlined text-emerald-500 mr-3 text-lg">check_circle</span>
+                            Özel ve Hareketli Emojiler
+                        </li>
+<li class="flex items-center text-slate-300 text-sm">
+<span class="material-symbols-outlined text-emerald-500 mr-3 text-lg">check_circle</span>
+                            Nitro Rozeti
+                        </li>
+<li class="flex items-center text-slate-300 text-sm opacity-40">
+<span class="material-symbols-outlined mr-3 text-lg">cancel</span>
+                            Sunucu Takviyeleri
+                        </li>
+</ul>
+<button class="w-full py-4 rounded-xl border border-outline-variant hover:bg-surface-container-high transition-all text-white font-bold">
+                        Hemen Al
+                    </button>
+</div>
+<!-- Nitro Full (Featured) -->
+<div class="bg-primary-container relative rounded-3xl p-8 flex flex-col shadow-2xl shadow-primary-container/30 transform scale-105 z-10 overflow-hidden">
+<div class="absolute top-0 right-0 p-4">
+<div class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-bold text-white uppercase tracking-tighter">En Popüler</div>
+</div>
+<div class="mb-8">
+<h3 class="text-2xl font-bold text-white mb-1">Nitro</h3>
+<p class="text-white/80 text-sm">Eksiksiz Discord deneyimi.</p>
+</div>
+<div class="text-4xl font-extrabold text-white mb-8">104,99 TL <span class="text-lg text-white/60 font-normal">/ Ay</span></div>
+<ul class="space-y-4 mb-10 flex-1">
+<li class="flex items-center text-white text-sm">
+<span class="material-symbols-outlined text-white mr-3 text-lg">check_circle</span>
+                            500MB Yükleme Boyutu
+                        </li>
+<li class="flex items-center text-white text-sm">
+<span class="material-symbols-outlined text-white mr-3 text-lg">check_circle</span>
+                            4K/60fps Yayın Kalitesi
+                        </li>
+<li class="flex items-center text-white text-sm">
+<span class="material-symbols-outlined text-white mr-3 text-lg">check_circle</span>
+                            2 Ücretsiz Sunucu Takviyesi
+                        </li>
+<li class="flex items-center text-white text-sm">
+<span class="material-symbols-outlined text-white mr-3 text-lg">check_circle</span>
+                            Özel Profil Temaları ve Afişleri
+                        </li>
+</ul>
+<button class="w-full py-4 rounded-xl bg-white text-primary-container hover:bg-slate-100 transition-all font-bold shadow-lg">
+                        Hemen Al
+                    </button>
+</div>
+</section>
+<!-- Store Preview -->
+<section class="mt-24 border-t border-slate-800/20 pt-16">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h2 class="text-3xl font-headline font-bold text-white mb-2">Mağaza: Yeni Koleksiyonlar</h2>
+<p class="text-slate-400">Profilini özel avatar dekorasyonları ve efektlerle kişiselleştir.</p>
+</div>
+<button class="text-primary hover:underline font-bold text-sm">Tümünü Gör</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Item 1 -->
+<div class="glass-panel rounded-2xl p-4 cursor-pointer group">
+<div class="bg-surface-container-highest rounded-xl h-40 mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Futuristic neon glowing avatar ring decoration with cybernetic details and deep purple lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpUPYJ983ncYo5rzaqSgRAu9EojFtPpaBAw1XY4YbfOAuw3wr4uVgU84bJYhyU8ZV66ag9O5CUvFVdY5UFMByqpmS1Po7w3MqSdhIsYrRk08K6s9JwXf4cphQmWkjyTtHzyvP14B3PBxTHwxUR0KkVEeqeWLMnP1lYyEXyOsQ58VqUeQ-4-Rn7t1COhYNTx5aTrBZ1VdjLnOnx7XIrGvusjXWl_1ppqpEhRTNbBR3_OVbjGra2bKWrG-fQqqwMz_39BV77GXuXLfzR"/>
+</div>
+<h4 class="text-white font-bold text-sm mb-1">Neon Cyber Ring</h4>
+<div class="flex items-center justify-between">
+<span class="text-slate-400 text-xs">Avatar Dekorasyonu</span>
+<span class="text-primary-container font-bold text-xs">49,99 TL</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="glass-panel rounded-2xl p-4 cursor-pointer group">
+<div class="bg-surface-container-highest rounded-xl h-40 mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Ethereal floating magic particles and sparkles in a deep dark space background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0ZQl9HHuFBqhRryL7hcaMlE21tbuTL-ZJQYGdoEUQetPpY4l0aHE8QOeHCZoFC6ebOrpZiXLRfgxFwg7mQarCjGt1Uz4L-RfHQP7naNMaEtRXIAmXGe1VxidQloDy6wdohbehoejuFrMob8jGGS271Wc4DidaPxYgpmHoWXPu1NxGGViQ6vPZDP2aK_uOBIISHRH-UHC6G5Sqe_sm7bFGV-77Pygsh1TGKrX00-fJJu_eGGAH8a3N9CRNt9WveCjc-glDrV5uubQ3"/>
+</div>
+<h4 class="text-white font-bold text-sm mb-1">Mistik Parıltı</h4>
+<div class="flex items-center justify-between">
+<span class="text-slate-400 text-xs">Profil Efekti</span>
+<span class="text-primary-container font-bold text-xs">34,99 TL</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="glass-panel rounded-2xl p-4 cursor-pointer group">
+<div class="bg-surface-container-highest rounded-xl h-40 mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Minimalist abstract 3D geometric shapes with soft shadows and pastel gradients" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBPL1LoQ3xdJiyIIC-fyUtOD2B3_Pnzh7lCXBN6MesHX8CyDbzH9xmqYswl5F6ZrUMaAnO_LACoXgPgjEqyuahfiGWxFtPM188p4Sc3hnp2cyjhDGoZw93Yrl3Rjwf5ZmyLUlIFfz6q9zTTe-sfFDZE1nrloLSMkV88mSw34ePUCm9DIIpshbIbz-nGJe-zlquYxqtTFwp1AomFYwWnYYpKodXxrIsyV3laSJyT6mRvFmzqeyzmeFJh3ocDfAOlN9PxZ5GigBsUTHs"/>
+</div>
+<h4 class="text-white font-bold text-sm mb-1">Geometrik Rüya</h4>
+<div class="flex items-center justify-between">
+<span class="text-slate-400 text-xs">Avatar Dekorasyonu</span>
+<span class="text-primary-container font-bold text-xs">59,99 TL</span>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="glass-panel rounded-2xl p-4 cursor-pointer group">
+<div class="bg-surface-container-highest rounded-xl h-40 mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Vibrant orange and red flame-like abstract patterns with high contrast on black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDioC5xKu2e7zirHEwGzXOoroXinz5Ne1LNvT7Uk-f3hAHuA916LEzQUvjLtH9E4L7nJ5SlHOTbh4EL4rqooW0If1Sl86F9GPABdhvQSnnxI42iYyJlmEDMYKk50VTnZ75YtVDcVuZwZ4nQclNBMiHcama_YencA8ktFAvMqaIqzuzDo4Thh6pOXJ-7rq-oxb5Us-nXuG9TxRTFWKR4wRe1gFdFdOWSIqxINyniUh9gC6C_Cs6vDtldww-lP_2xvSqMHlFb0oTu8H1V"/>
+</div>
+<h4 class="text-white font-bold text-sm mb-1">Cehennem Ateşi</h4>
+<div class="flex items-center justify-between">
+<span class="text-slate-400 text-xs">Profil Efekti</span>
+<span class="text-primary-container font-bold text-xs">44,99 TL</span>
+</div>
+</div>
+</div>
+</section>
+<footer class="mt-32 pb-16 text-center">
+<div class="flex justify-center space-x-8 mb-8 opacity-40">
+<img class="h-6 filter grayscale" data-alt="Discord official logo in white on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFQEJXjgkNUcXEBGS58-Q8w6J5PiDBGvPOrbtor8JRqm9sRtUX_zllXd-ObkYRieRvIskFdHeaHrUaXuy5Pyh4AjTXHpioAguaJOkOdmOA-KsontVHW64pkXHAQ5vb_YaZ0AeWYeFSjdmg1k2kO1JMYkTgJ5tl2qY9_Q9yZa24QqOCFnz0_Jp2D5ltOyC14RUY2jQwDEcEyPMVelVNxji-xNVbKWqV38a8Hkn7ylk63lUGXi5gRkL-A0Pvf_ghIz6TxFn87bZ4QPuc"/>
+<span class="material-symbols-outlined text-2xl">rocket_launch</span>
+<span class="material-symbols-outlined text-2xl">verified</span>
+</div>
+<p class="text-slate-500 text-xs">© 2024 Dijital Atölye. Bu tasarım bir konsept çalışmasıdır. Discord Inc. ile bir bağlantısı yoktur.</p>
+</footer>
+</div>
+</main>
+</body></html>

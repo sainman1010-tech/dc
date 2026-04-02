@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dijital Atölye | Keşfet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-surface": "#e0e3e7",
+                        "tertiary-container": "#bd29e0",
+                        "primary-fixed": "#e0e0ff",
+                        "on-error": "#690005",
+                        "on-error-container": "#ffdad6",
+                        "surface": "#101417",
+                        "surface-container": "#1c2023",
+                        "inverse-primary": "#3f4cda",
+                        "on-tertiary-fixed": "#340041",
+                        "surface-bright": "#363a3d",
+                        "on-primary-fixed-variant": "#222fc2",
+                        "on-tertiary-fixed-variant": "#790094",
+                        "error-container": "#93000a",
+                        "on-primary": "#000da4",
+                        "tertiary-fixed": "#fdd6ff",
+                        "on-primary-fixed": "#000569",
+                        "on-surface-variant": "#c6c5d7",
+                        "on-tertiary": "#560069",
+                        "surface-container-low": "#181c1f",
+                        "outline": "#8f8fa0",
+                        "on-primary-container": "#fffdff",
+                        "secondary-container": "#28418e",
+                        "tertiary-fixed-dim": "#f5aeff",
+                        "tertiary": "#f5aeff",
+                        "on-tertiary-container": "#fffdff",
+                        "inverse-on-surface": "#2d3134",
+                        "primary-container": "#5865f2",
+                        "inverse-surface": "#e0e3e7",
+                        "primary": "#bec2ff",
+                        "surface-variant": "#313538",
+                        "on-secondary-fixed": "#00164f",
+                        "secondary": "#b6c4ff",
+                        "background": "#101417",
+                        "surface-tint": "#bec2ff",
+                        "primary-fixed-dim": "#bec2ff",
+                        "outline-variant": "#454655",
+                        "surface-container-highest": "#313538",
+                        "surface-container-lowest": "#0b0f11",
+                        "on-background": "#e0e3e7",
+                        "surface-dim": "#101417",
+                        "surface-container-high": "#262a2d",
+                        "on-secondary-container": "#9db2ff",
+                        "secondary-fixed": "#dce1ff",
+                        "on-secondary": "#092977",
+                        "error": "#ffb4ab",
+                        "secondary-fixed-dim": "#b6c4ff",
+                        "on-secondary-fixed-variant": "#28418e"
+                    },
+                    fontFamily: {
+                        "headline": ["Be Vietnam Pro"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #101417;
+            color: #e0e3e7;
+            font-family: 'Inter', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="flex h-screen overflow-hidden">
+<!-- SideNavBar (Leftmost - Left Docked) -->
+<aside class="fixed left-0 top-0 h-full z-50 flex flex-col bg-[#0b0e14] w-20 items-center py-4 font-headline tracking-wide">
+<!-- Brand Logo/Home Icon -->
+<div class="mb-4 group relative flex items-center justify-center">
+<div class="absolute left-0 w-1 h-2 bg-white rounded-r-full transition-all duration-300 opacity-0 group-hover:h-5 group-hover:opacity-100"></div>
+<div class="w-12 h-12 flex items-center justify-center bg-[#5865F2] text-white rounded-2xl transition-all duration-300 shadow-lg cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+</div>
+</div>
+<div class="w-8 h-[2px] bg-slate-800 rounded-full mb-4"></div>
+<!-- Navigation Icons -->
+<nav class="flex flex-col gap-3 flex-1 overflow-y-auto hide-scrollbar items-center w-full">
+<!-- Active State for Explore -->
+<div class="group relative flex items-center justify-center w-full">
+<div class="absolute left-0 w-1 h-10 bg-white rounded-r-full transition-all duration-300 opacity-100"></div>
+<div class="w-12 h-12 flex items-center justify-center bg-[#5865F2] text-white rounded-2xl transition-all duration-300 scale-105 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+</div>
+</div>
+<!-- Inactive Icons -->
+<div class="group relative flex items-center justify-center w-full">
+<div class="absolute left-0 w-1 h-2 bg-white rounded-r-full transition-all duration-300 opacity-0 group-hover:h-5 group-hover:opacity-100"></div>
+<div class="w-12 h-12 flex items-center justify-center bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl hover:bg-[#5865F2] hover:text-white transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined">add_circle</span>
+</div>
+</div>
+<div class="group relative flex items-center justify-center w-full">
+<div class="absolute left-0 w-1 h-2 bg-white rounded-r-full transition-all duration-300 opacity-0 group-hover:h-5 group-hover:opacity-100"></div>
+<div class="w-12 h-12 flex items-center justify-center bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl hover:bg-[#5865F2] hover:text-white transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined">download</span>
+</div>
+</div>
+</nav>
+<!-- Bottom Actions -->
+<div class="flex flex-col gap-3 mt-auto items-center">
+<div class="w-12 h-12 flex items-center justify-center bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl hover:bg-[#5865F2] hover:text-white transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<div class="w-12 h-12 overflow-hidden rounded-[50%] hover:rounded-2xl transition-all duration-300 cursor-pointer border-2 border-transparent hover:border-[#5865F2]">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a professional male with a friendly expression and short dark hair in high-key studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDwXkFg_j8ahnCZA1O_9zsKQdzC5J62u1_AH52paf7fd91JOaHAHO-oC0QwuzWaRAjhhlZbNvoCR84IGr7EbVKxbAvrT_3gAMqbcAkdXM4MqphO737_kgr5cn-dm6-mxB3eVvm2SyHqj86VqKV6HsyyNP1ouk-fmY2nxLZXVptkWa9g3k0dYC2xgrtV2STayRzp-G5_hclbkEVvEYSvNDMpOGFFtkk5gI4VekWFzqp_4i9alja9wrURhfDcP8kV1_EBY-_xfQUlRly"/>
+</div>
+</div>
+</aside>
+<!-- Categories SideNav (Secondary Sidebar) -->
+<nav class="fixed left-20 top-0 h-full z-40 flex flex-col bg-[#11141b] w-60 border-r border-slate-800/20 font-body text-sm">
+<div class="px-4 py-6">
+<h1 class="text-slate-100 font-headline font-bold text-xl tracking-tight mb-2">Keşfet</h1>
+<p class="text-slate-400 text-xs">Dijital Atölye Toplulukları</p>
+</div>
+<div class="flex-1 px-2 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 bg-slate-800 text-slate-100 font-semibold rounded-md transition-all" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">public</span>
+<span>Ana Sayfa</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">sports_esports</span>
+<span>Oyun</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">music_note</span>
+<span>Müzik</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">school</span>
+<span>Eğitim</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">science</span>
+<span>Bilim &amp; Teknoloji</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">theater_comedy</span>
+<span>Eğlence</span>
+</a>
+</div>
+<div class="p-4 bg-slate-950/30">
+<button class="w-full py-2 bg-primary-container hover:bg-[#4752c4] text-white font-bold rounded-lg transition-colors flex items-center justify-center gap-2 text-xs">
+<span class="material-symbols-outlined text-sm">person_add</span>
+                Davet Et
+            </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-80 flex-1 h-screen overflow-y-auto bg-surface relative">
+<!-- Header / Hero Section -->
+<header class="relative w-full h-[320px] flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.4]" data-alt="abstract flowing liquid motion in deep purple and dark blue tones with subtle digital grain and soft glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDYe9lkNu_knYMxbZWxcFSSsc2DmdZLHQHgF9QkPvtfxQScfvudO6HLEp_QSOTxESf2Hxbdud-6yvpiF2-8HDV04P9SdW366zbUvrvysLPHAMlmYOPvTDzBjt8Of5Hf37Lt7zUuCFJPwP5VXqMZ3mjJQTvFOTRZDRaqtNysL3dvomiUomwSik02j2y6ezfpxc0d6fLBHaUJhVUfogy2JykUWIcMbQsMzEUXv8z-lD4A9dNBpHlU2jpXaj9UKeWfv5coaflhOn7l_YR"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-surface/60 to-surface"></div>
+</div>
+<div class="relative z-10 text-center px-6 w-full max-w-2xl">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-white mb-6 drop-shadow-md">Dijital bir topluluk bul</h2>
+<div class="relative group">
+<input class="w-full h-14 bg-surface-container-highest border-none rounded-xl px-12 text-on-surface placeholder:text-slate-500 focus:ring-2 focus:ring-primary-container transition-all shadow-2xl" placeholder="Bir sunucu ara..." type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-white transition-colors">search</span>
+</div>
+</div>
+</header>
+<!-- Grid Section -->
+<section class="p-8 max-w-7xl mx-auto">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-headline font-bold text-white tracking-tight">Öne Çıkan Topluluklar</h3>
+<div class="flex gap-2">
+<button class="p-2 rounded-lg bg-surface-container-high text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Server Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-xl overflow-hidden group hover:bg-surface-container-high transition-all cursor-pointer shadow-xl border border-white/5 hover:border-white/10">
+<div class="h-32 relative">
+<img class="w-full h-full object-cover" data-alt="vintage computer hardware and retro technology gadgets on a desk with cinematic lighting and cyan highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfmuUu1per1igjbKlAEaIik1H8uzJ_2gLg0lXxL9omW6DfpmtkNCodvVE9ZQlbYRwS0RDxCOgleVPgOBeLoDrhP3uSDbgxI-FOhaIyFe2x2-v4jwKq5-T-EpWAh_SYjpoIVI4mdHkgfZiTmFY87Z0YRGyhRpdA_LfNb-u0AsiW3XfifJFxWl2mVyvQ5g81il5r-t-d99vByEn4pdi2zD1OPCwJT7ZPyP-OYyjQK0f6NKy0gL_tRL_HK37b2p81kfrMNooRr6ScTxuW"/>
+<div class="absolute -bottom-6 left-4 w-12 h-12 rounded-2xl bg-surface p-1 shadow-lg">
+<div class="w-full h-full rounded-xl bg-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container">terminal</span>
+</div>
+</div>
+</div>
+<div class="pt-8 p-4">
+<div class="flex items-center gap-1 text-xs font-bold text-slate-100 mb-1">
+<span class="material-symbols-outlined text-[14px] text-primary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            Kodlama Dünyası
+                        </div>
+<p class="text-xs text-slate-400 mb-4 line-clamp-2 leading-relaxed">Yeni nesil geliştiriciler için kod paylaşımı, proje yardımı ve kariyer fırsatları.</p>
+<div class="flex items-center gap-4 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span>2.4k Aktif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-slate-700"></div>
+<span>15k Üye</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-xl overflow-hidden group hover:bg-surface-container-high transition-all cursor-pointer shadow-xl border border-white/5 hover:border-white/10">
+<div class="h-32 relative">
+<img class="w-full h-full object-cover" data-alt="professional gaming setup with neon glowing keyboard and mouse in a dark moody room with purple and blue backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2GpauaZjaeL6wrC-2ptJb-Q6Pr5J0A5cBvn1YIl53iK_aoB8BvQ87CZaB8sSXiB8ud_GmwmuQ1FPPgemLAkQ8d1Bf2arpglEpNykouiWpQYYX_cDzEZ8tR8_rGEjpmf_QuOpBcxOsc5JVBLzSPADOxDYbEmKNtNc2VW9W_X3C_AI-QzxuCxqZ_iQF1_Z-VDI4t1CzOVE7sNrTnzYgMSx1AlcETm74i5s4dq1fens_3buaNTwdv6sH9ZrokJjoYK3pJrl7nDQkSodZ"/>
+<div class="absolute -bottom-6 left-4 w-12 h-12 rounded-2xl bg-surface p-1 shadow-lg">
+<div class="w-full h-full rounded-xl bg-slate-800 flex items-center justify-center text-white">
+<span class="material-symbols-outlined">sports_esports</span>
+</div>
+</div>
+</div>
+<div class="pt-8 p-4">
+<div class="text-xs font-bold text-slate-100 mb-1">Gamer Hub</div>
+<p class="text-xs text-slate-400 mb-4 line-clamp-2 leading-relaxed">Turnuvalar, oyun arkadaşı arayanlar ve en son donanım tartışmaları için buradayız.</p>
+<div class="flex items-center gap-4 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span>842 Aktif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-slate-700"></div>
+<span>8k Üye</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-xl overflow-hidden group hover:bg-surface-container-high transition-all cursor-pointer shadow-xl border border-white/5 hover:border-white/10">
+<div class="h-32 relative">
+<img class="w-full h-full object-cover" data-alt="close-up of a designer's workspace with colorful Pantone swatches and a modern graphic tablet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5FmImViBrbZ53ql2QVrc0FmFxa7UShsyz3j6nmXpRsHGESzGg5eRcU2hYatePDuFsC_fI4BMprdimQ2axg8QQshreN-f1ycyAXaQw-t6EXhM411Tq6_XExOFPzZOIx1OacTSQo2sos-RFytlAH7RhK7SxKd3gUztSKfAUL-tcZLvlJj19lBE6zql6eZ73Sc8WHfbCj944yi4esQEBDzsz_EQcB-Nt6VttpryUYdC-QOGA07-4y9xK3orD2YHbG7-e1vL2dpr1eFaI"/>
+<div class="absolute -bottom-6 left-4 w-12 h-12 rounded-2xl bg-surface p-1 shadow-lg">
+<div class="w-full h-full rounded-xl bg-slate-800 flex items-center justify-center text-white">
+<span class="material-symbols-outlined">palette</span>
+</div>
+</div>
+</div>
+<div class="pt-8 p-4">
+<div class="text-xs font-bold text-slate-100 mb-1">Tasarım Atölyesi</div>
+<p class="text-xs text-slate-400 mb-4 line-clamp-2 leading-relaxed">UI/UX, illüstrasyon ve hareketli grafik tutkunları için yaratıcı bir liman.</p>
+<div class="flex items-center gap-4 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span>1.2k Aktif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-slate-700"></div>
+<span>24k Üye</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container rounded-xl overflow-hidden group hover:bg-surface-container-high transition-all cursor-pointer shadow-xl border border-white/5 hover:border-white/10">
+<div class="h-32 relative">
+<img class="w-full h-full object-cover" data-alt="professional recording studio with high-end microphones and soundproof walls in low ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3vMiSqbIAF4bZX3wWE70Nk3G2btItziKHXmF8W_tAwYIqY_sA5XL4iWshXHt_HoVTyOL2iA6w9DsgMlRHRxVlXSz5EgQaN4vQV16P0t2CZaYWXV3NUMSqC8ZaTbWf--FSgsOgolSCL8rkKlatuXJl_L14qQHdMIaqJxY9EfC51R6b9HsYKVaoodou7D9d3uAMxrz5HPYfkU5L9Zlbl91U1pzgj0c2eH8xHyJXUwIRiwcTUn6oTjAJ7XzcYuQ9MtLLFEk976ZjlhmR"/>
+<div class="absolute -bottom-6 left-4 w-12 h-12 rounded-2xl bg-surface p-1 shadow-lg">
+<div class="w-full h-full rounded-xl bg-slate-800 flex items-center justify-center text-white">
+<span class="material-symbols-outlined">music_note</span>
+</div>
+</div>
+</div>
+<div class="pt-8 p-4">
+<div class="text-xs font-bold text-slate-100 mb-1">Müzik Üretim</div>
+<p class="text-xs text-slate-400 mb-4 line-clamp-2 leading-relaxed">Beat-making, mix &amp; mastering ve enstrüman dersleri üzerine uzmanlaşmış topluluk.</p>
+<div class="flex items-center gap-4 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span>320 Aktif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-slate-700"></div>
+<span>4k Üye</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container rounded-xl overflow-hidden group hover:bg-surface-container-high transition-all cursor-pointer shadow-xl border border-white/5 hover:border-white/10">
+<div class="h-32 relative">
+<img class="w-full h-full object-cover" data-alt="abstract scientific visualization of atoms and molecules in a dark clean aesthetic with white and light blue glows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2p9pHDwhguReFzUCVlpAjj0QrR1gdu-HgE5U_iGSycT6VWVcLD91ua9Y1Y0zr5-Xkk3Os1YBls5h9VvN_TK52_hOGXMbWGlds7Kbhuu_WVJaesDLj5cug5G7Z53iTbj_SDf7pm5gDI5FQ5l1FFHX7XWnHKkCkMvxuh2p5NmOC6gf2J0wvS9Xw4QEHCHoOa_uH_QX3fepiXHNi08CzyC4ptkztImbehk_bFZz3KQQgM5gGuihj215qN2pbIAj7a8yveBi7in6tlYlt"/>
+<div class="absolute -bottom-6 left-4 w-12 h-12 rounded-2xl bg-surface p-1 shadow-lg">
+<div class="w-full h-full rounded-xl bg-slate-800 flex items-center justify-center text-white">
+<span class="material-symbols-outlined">biotech</span>
+</div>
+</div>
+</div>
+<div class="pt-8 p-4">
+<div class="text-xs font-bold text-slate-100 mb-1">Bilim Kahvesi</div>
+<p class="text-xs text-slate-400 mb-4 line-clamp-2 leading-relaxed">Kuantum fiziğinden astrobiyolojiye kadar her şeyin tartışıldığı meraklılar grubu.</p>
+<div class="flex items-center gap-4 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span>144 Aktif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-slate-700"></div>
+<span>2.1k Üye</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container rounded-xl overflow-hidden group hover:bg-surface-container-high transition-all cursor-pointer shadow-xl border border-white/5 hover:border-white/10">
+<div class="h-32 relative">
+<img class="w-full h-full object-cover" data-alt="close-up of lines of green code on a dark computer monitor reflecting on a glass surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPE2Cs5FoJtcNKafMIOqvuzz7TInORrKEZVtX03NKKYafKELr88cPX3zWDBB0p9mXjk-biZAfSNOYX1xbSkfUOGSqAfl8t0x0rUzy_K7m6KxvYzD69WnRueRfqADIp_lIYw3XizJyhcqxeSwctynlhb1Jucpp1ihBTgbvuozRvkN_44XvvMuMebCRuenJnNBkc0RKeM9OAz9wwZC-okhKDDZHWwsgDRnApsQVn2pO_zzRzphPeMF5Lc0shEPMR5TdUflaiq5hBaTyL"/>
+<div class="absolute -bottom-6 left-4 w-12 h-12 rounded-2xl bg-surface p-1 shadow-lg">
+<div class="w-full h-full rounded-xl bg-slate-800 flex items-center justify-center text-white">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+</div>
+</div>
+<div class="pt-8 p-4">
+<div class="text-xs font-bold text-slate-100 mb-1">AI Geliştirici</div>
+<p class="text-xs text-slate-400 mb-4 line-clamp-2 leading-relaxed">Yapay zeka modelleri, LLM'ler ve otomasyon araçları üzerine teknik bir kütüphane.</p>
+<div class="flex items-center gap-4 text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span>560 Aktif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-slate-700"></div>
+<span>5k Üye</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State/Call to action Card -->
+<div class="bg-transparent border-2 border-dashed border-slate-800 rounded-xl flex flex-col items-center justify-center p-6 group hover:border-primary-container transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-slate-900 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-slate-500 group-hover:text-primary-container">add</span>
+</div>
+<p class="text-sm font-bold text-slate-500 group-hover:text-slate-300">Kendi topluluğunu kur</p>
+</div>
+</div>
+</section>
+<!-- Footer Note -->
+<footer class="p-8 text-center text-slate-600 text-xs mt-12 border-t border-slate-800/20">
+<p>© 2024 Dijital Atölye. Tüm hakları saklıdır. Bu bir keşfet arayüz tasarımıdır.</p>
+</footer>
+</main>
+</body></html>

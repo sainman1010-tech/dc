@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-surface": "#e0e3e7",
+            "tertiary-container": "#bd29e0",
+            "primary-fixed": "#e0e0ff",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "surface": "#101417",
+            "surface-container": "#1c2023",
+            "inverse-primary": "#3f4cda",
+            "on-tertiary-fixed": "#340041",
+            "surface-bright": "#363a3d",
+            "on-primary-fixed-variant": "#222fc2",
+            "on-tertiary-fixed-variant": "#790094",
+            "error-container": "#93000a",
+            "on-primary": "#000da4",
+            "tertiary-fixed": "#fdd6ff",
+            "on-primary-fixed": "#000569",
+            "on-surface-variant": "#c6c5d7",
+            "on-tertiary": "#560069",
+            "surface-container-low": "#181c1f",
+            "outline": "#8f8fa0",
+            "on-primary-container": "#fffdff",
+            "secondary-container": "#28418e",
+            "tertiary-fixed-dim": "#f5aeff",
+            "tertiary": "#f5aeff",
+            "on-tertiary-container": "#fffdff",
+            "inverse-on-surface": "#2d3134",
+            "primary-container": "#5865f2",
+            "inverse-surface": "#e0e3e7",
+            "primary": "#bec2ff",
+            "surface-variant": "#313538",
+            "on-secondary-fixed": "#00164f",
+            "secondary": "#b6c4ff",
+            "background": "#101417",
+            "surface-tint": "#bec2ff",
+            "primary-fixed-dim": "#bec2ff",
+            "outline-variant": "#454655",
+            "surface-container-highest": "#313538",
+            "surface-container-lowest": "#0b0f11",
+            "on-background": "#e0e3e7",
+            "surface-dim": "#101417",
+            "surface-container-high": "#262a2d",
+            "on-secondary-container": "#9db2ff",
+            "secondary-fixed": "#dce1ff",
+            "on-secondary": "#092977",
+            "error": "#ffb4ab",
+            "secondary-fixed-dim": "#b6c4ff",
+            "on-secondary-fixed-variant": "#28418e"
+          },
+          fontFamily: {
+            "headline": ["Be Vietnam Pro"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #1c2023;
+      border-radius: 10px;
+    }
+    .server-icon-active::before {
+      content: '';
+      position: absolute;
+      left: -12px;
+      height: 40px;
+      width: 4px;
+      background-color: white;
+      border-radius: 0 4px 4px 0;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary-container selection:text-white antialiased overflow-hidden h-screen flex">
+<!-- Leftmost SideNavBar (Fixed Dock) -->
+<aside class="fixed left-0 top-0 h-full z-50 flex flex-col bg-[#0b0e14] h-screen w-20 flex flex-col items-center py-4 font-be-vietnam-pro tracking-wide">
+<!-- Home Active Tab -->
+<div class="relative flex items-center justify-center w-full mb-2">
+<div class="server-icon-active absolute left-0"></div>
+<button class="bg-[#5865F2] text-white rounded-2xl h-12 w-12 flex items-center justify-center scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+</button>
+</div>
+<div class="w-8 h-[2px] bg-surface-variant rounded-full my-2"></div>
+<!-- Servers (Simulated) -->
+<div class="flex flex-col gap-2 overflow-y-auto custom-scrollbar items-center w-full">
+<button class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 h-12 w-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white group">
+<span class="material-symbols-outlined">explore</span>
+</button>
+<button class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 h-12 w-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<button class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 h-12 w-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<div class="mt-auto flex flex-col gap-4 items-center">
+<button class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 h-12 w-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="bg-slate-900 text-slate-400 rounded-[50%] hover:rounded-2xl transition-all duration-300 h-12 w-12 flex items-center justify-center hover:bg-[#5865F2] hover:text-white overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a young man with a friendly expression and short dark hair in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz1L95cOyYaXcUwQ_Q6mx6RaCqCJDg4u6hx8p_xIq5RERqywPYP3WnBzJlNsj1dpuCjTZOSBSvwv9Mdm11XjOu-_8RMKFVxJbfPygyv6warfzCTtipA4swyIOMppT1WgIN_QAeFBsNfIklYdpWTPWAhp70a_kCN2bmx7hb4XK2V8ovJcnjAd9svqDfXqVU0tYdSxLtnVnsT_d9RecTrWbrgRO8Dvfcx-Q-ScEnoZzfWNCKDsha8xoDqWLAjHEXnJLxb7rfYX6C7oYD"/>
+</button>
+</div>
+</aside>
+<!-- Secondary Sidebar (Friend List) -->
+<nav class="fixed left-20 top-0 h-full z-40 flex flex-col bg-[#11141b] h-screen w-60 border-r border-slate-800/20 font-be-vietnam-pro text-sm">
+<div class="px-4 py-3 flex items-center justify-center">
+<button class="w-full bg-surface-container-lowest text-slate-400 text-left px-3 py-1.5 rounded-md text-xs border border-transparent hover:border-slate-700/50 transition-colors">
+        Arkadaş Bul veya Bir Sohbet Başlat
+      </button>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar mt-2 px-2">
+<!-- Static Navigation -->
+<div class="flex flex-col gap-1 mb-6">
+<button class="flex items-center gap-3 px-3 py-2 bg-slate-800 text-slate-100 font-semibold rounded-md w-full">
+<span class="material-symbols-outlined text-xl">people</span>
+<span>Arkadaşlar</span>
+</button>
+<button class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-all duration-200 w-full group">
+<span class="material-symbols-outlined text-xl group-hover:text-tertiary">bolt</span>
+<span>Nitro</span>
+</button>
+</div>
+<!-- DM List Header -->
+<div class="px-3 mb-2 flex justify-between items-center group">
+<span class="text-[11px] font-bold text-slate-500 tracking-wider">DİREKT MESAJLAR</span>
+<button class="text-slate-500 hover:text-slate-200 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<!-- DM Contacts -->
+<div class="flex flex-col gap-0.5">
+<button class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-all duration-200 w-full">
+<div class="relative">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="professional portrait of a woman with long wavy hair and a confident smile against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRGcE1XgWpW-3cGc3-gGPLziwsNd07r7dXnAYvMsxOB1Vdn7Ed2ZJZPrgkgnO0H4fAV7xcNfSXSahQ4r7xtDfIRSgYuFyQxRf8mOJfb4Qr8PhkdeKYBsfUJs3d5KtWMiicLNj1RDYU4-HdwYAlz5TzKubm7PenbSPq1G8O77Ksp_dsT_28Sq6H6Y_-sUNf8MdB2SQRtVs5rASzwijjy7FqAixKGro9Dj9DQqQ5Rq1bCkfSoxPKGKjHuxo_tc9NbZz6_T7XNScY6__-"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<span class="font-medium">Selena Yalçın</span>
+</button>
+<button class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-all duration-200 w-full">
+<div class="relative">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="close-up of a smiling man with neat beard and styled hair in a casual outdoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuGx1Wz3xQPV-UzoeqZDrhsmLbuc77aB_FqYZiWsAMWxJB3rCAMAsjmk4CyOlUTwkc275msRl8suph1S9lOj6czHYc6e1HUpXV13WIZjR-SIYC_nD4DVY5XMwjWKfQlGRx4fRU3F4UD0U1iiI3vHFOyXSC9__LaaJhwyR78tJBvICblOBFcdaW0UULOKfKAlDt0yJQBi2M3KrZkljff65-BHlOsY2wQF-MbtYNTzecQI9Uv11JoMhAd4NUaaIsulCN1ENseK6AdfdF"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-yellow-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<span class="font-medium">Caner Demir</span>
+</button>
+<button class="flex items-center gap-3 px-3 py-2 text-slate-400 hover:bg-slate-800/50 hover:text-slate-200 rounded-md transition-all duration-200 w-full">
+<div class="relative">
+<img class="w-8 h-8 rounded-full object-cover opacity-50" data-alt="waist-up photo of a woman in business attire looking thoughtfully off-camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrTjpxLm2Mp7IvJ7Um0zKgt6ReYlBpBLUGjuYAb_kzsRqyaVsp7M4TQdhIl1GEGL3v1uSO6jyKBBigEo5yMEcWXRmXm-U9_YqOCvzR1m50wDMHSmvHkR7d9-M8CDc_3JK7sWUzOm3rUKVRo5VKCCVmQ7SScutbznpe9Xdgo55NUp_AGGO0Q0iBhuJ26xftRaE03Q7Wubce_rXU4JcNAeeSjUXA5QmwFk9-vNZS_FkpyJe_ek5tju3ToFEGbIdY0XuYW8aMURsZDwH9"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-slate-600 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<span class="font-medium text-slate-500">Merve Aydın</span>
+</button>
+</div>
+</div>
+<!-- Footer Profile Control -->
+<div class="bg-slate-950/40 p-2 flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 hover:bg-slate-800/50 p-1 rounded-md cursor-pointer transition-colors flex-1 min-w-0">
+<div class="relative flex-shrink-0">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="user profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuCZ0G3TCSv4sGFExjpXncTGK5eMRA88VOcLLzwlLI60ZqzdGTi2-FQ3H20M7lr9nye_KsLi2qMKE_DsVj48J4U7ZFoKjEDmBBn5Pwa81mV-bBlpDNo77lA3CpVbx_G0_VJ3rfcoaEWwfmHpMSMsjO0MY3YghYkdFdLNo-vHmc6Gn8_ykvsLoK3cA5Tb6-uoCMvJPCVe_jvKwmRGiILp7Vqx4y9d7tj4kJVcwF7rvy1Aqf5O1ERuK3WFl2yJFEkBn6bpOEzaik7IIg"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-[#11141b] rounded-full"></div>
+</div>
+<div class="min-w-0">
+<p class="text-xs font-bold text-slate-100 truncate">DijitalAtölye</p>
+<p class="text-[10px] text-slate-500 truncate">#0001</p>
+</div>
+</div>
+<div class="flex gap-0.5">
+<button class="p-1.5 text-slate-400 hover:bg-slate-800 rounded-md transition-colors"><span class="material-symbols-outlined text-lg">mic</span></button>
+<button class="p-1.5 text-slate-400 hover:bg-slate-800 rounded-md transition-colors"><span class="material-symbols-outlined text-lg">headset</span></button>
+<button class="p-1.5 text-slate-400 hover:bg-slate-800 rounded-md transition-colors"><span class="material-symbols-outlined text-lg">settings</span></button>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-80 flex-1 flex flex-col h-screen bg-surface relative">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between px-4 h-12 bg-slate-800/50 backdrop-blur-md border-b border-slate-800/10 z-30 font-be-vietnam-pro">
+<div class="flex items-center gap-4 h-full">
+<div class="flex items-center gap-2 pr-4 border-r border-slate-700/50">
+<span class="material-symbols-outlined text-slate-400" style="font-variation-settings: 'FILL' 1;">people</span>
+<h1 class="text-base font-semibold text-slate-100">Arkadaşlar</h1>
+</div>
+<nav class="flex items-center gap-4 text-sm font-medium">
+<button class="px-2 py-0.5 rounded bg-slate-700 text-slate-100">Çevrimiçi</button>
+<button class="px-2 py-0.5 text-slate-400 hover:text-slate-200 hover:bg-slate-700/30 rounded transition-colors">Hepsi</button>
+<button class="px-2 py-0.5 text-slate-400 hover:text-slate-200 hover:bg-slate-700/30 rounded transition-colors">Bekleyen</button>
+<button class="px-2 py-0.5 text-slate-400 hover:text-slate-200 hover:bg-slate-700/30 rounded transition-colors">Engellenen</button>
+<button class="px-2 py-0.5 bg-emerald-600 text-white rounded font-bold hover:bg-emerald-700 transition-colors">Arkadaş Ekle</button>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-3 pr-4 border-r border-slate-700/50 text-slate-400">
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">chat_bubble</span></button>
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">inbox</span></button>
+<button class="hover:text-slate-100 transition-colors"><span class="material-symbols-outlined">help</span></button>
+</div>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<!-- Central Friends List (Bento-style Cards) -->
+<div class="flex-1 overflow-y-auto custom-scrollbar p-6">
+<div class="mb-4">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-4">ÇEVRİMİÇİ — 2</p>
+<div class="grid grid-cols-1 gap-1">
+<!-- Friend Row 1 -->
+<div class="group flex items-center justify-between p-3 rounded-lg hover:bg-slate-800/40 border border-transparent hover:border-slate-800/60 transition-all duration-200">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="woman profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFH92bn682Mpp1Xyu4HGC-lFSkTtKm2QPAjsWq85o2kTfd8j7DtNYjIAJzTlSeGXgcI-qDd82LgwzXYPClQ2giR0gTQXXUFciqWoLV_TeCwnXo0oc032nx4Tx6nMWoi0GovZJINzDLOJnIwSJDtcR8bZLKEXEuvUnDgsXs_eM3__EI7DD6DHDAzgxu_99esxn9_k4yTEUBtNO7d_miOC03MUkGuQQBRteM4qCL283mNYUYjCPRu3QdnqFJmXmmvVcd0tk1UeSdbDH0"/>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-emerald-500 border-4 border-[#101417] rounded-full"></div>
+</div>
+<div>
+<div class="flex items-center gap-1">
+<span class="text-on-surface font-bold">Selena Yalçın</span>
+<span class="text-xs text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity">selenay#4421</span>
+</div>
+<p class="text-xs text-slate-400">Çevrimiçi</p>
+</div>
+</div>
+<div class="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-9 h-9 flex items-center justify-center bg-slate-900 rounded-full text-slate-400 hover:text-emerald-500 transition-colors">
+<span class="material-symbols-outlined text-xl">chat_bubble</span>
+</button>
+<button class="w-9 h-9 flex items-center justify-center bg-slate-900 rounded-full text-slate-400 hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Friend Row 2 -->
+<div class="group flex items-center justify-between p-3 rounded-lg hover:bg-slate-800/40 border border-transparent hover:border-slate-800/60 transition-all duration-200">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="man profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgySTot94urgbLXUvYfqyM-uzoj4koRO_tCZMLOgj0nWjGQOdO2HHMG9ExGbQltInTGJyAa_zvF8rHw6SRsI1s7k3zp_5HU48PTLIAQNe-p897p4RbAGdpteTcfhuFVsng2gEhqmgrNhYYbnbIeczFRgscWIgqshHj7hzbUiIV-QH3tTIEFb2Z-LC286BnWt8liEdhZxtgrKEplO0a1iuKAwM4Nje0qtVqmmRi5SYFe_uAFVpdcREAQaGYZZCTvNnXyBNNh6RSdlB5"/>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-yellow-500 border-4 border-[#101417] rounded-full"></div>
+</div>
+<div>
+<div class="flex items-center gap-1">
+<span class="text-on-surface font-bold">Caner Demir</span>
+<span class="text-xs text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity">caner#1290</span>
+</div>
+<p class="text-xs text-slate-400">Boşta</p>
+</div>
+</div>
+<div class="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-9 h-9 flex items-center justify-center bg-slate-900 rounded-full text-slate-400 hover:text-emerald-500 transition-colors">
+<span class="material-symbols-outlined text-xl">chat_bubble</span>
+</button>
+<button class="w-9 h-9 flex items-center justify-center bg-slate-900 rounded-full text-slate-400 hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Glassmorphism Promotion Card (Nitro or Welcome) -->
+<div class="mt-8 relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#5865F2]/20 to-transparent p-6 border border-[#5865F2]/10 backdrop-blur-sm">
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="max-w-md">
+<h3 class="text-xl font-bold text-slate-100 mb-2">Henüz yeni bir şey yok</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Yeni arkadaşlar edindiğinde veya arkadaşların bir şeyler paylaştığında burada görebilirsin.</p>
+</div>
+<button class="bg-[#5865F2] hover:bg-[#4752c4] text-white px-6 py-2.5 rounded-lg font-bold transition-all shadow-lg shadow-[#5865F2]/20 whitespace-nowrap">
+              Topluluk Keşfet
+            </button>
+</div>
+<!-- Decorative elements -->
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-[#5865F2]/10 blur-3xl rounded-full"></div>
+</div>
+</div>
+<!-- Right Sidebar (Activity) -->
+<aside class="w-80 border-l border-slate-800/20 bg-surface-container-low p-4 overflow-y-auto custom-scrollbar hidden lg:block">
+<h2 class="text-lg font-extrabold text-slate-100 mb-6 font-be-vietnam-pro">Şu An Aktif</h2>
+<div class="flex flex-col gap-4">
+<!-- Activity Card 1 -->
+<div class="bg-surface-container rounded-xl p-4 border border-slate-700/20 hover:bg-surface-container-high transition-colors group cursor-pointer">
+<div class="flex items-start gap-3 mb-3">
+<div class="relative flex-shrink-0">
+<img class="w-8 h-8 rounded-full" data-alt="friend portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBre1JywDExvGnKrV9I5EJlK-_buXMPp9QBUyUWPzMcbXQBy1klk5CbGUNYoR4npRE6e3tb1BkQp84lZ4ayGsOFnQVZCn-M7Y4aVZmNC_tf3PgI9OQwy9AXu3mKwEpqjiFio5jWSbLu85F6Lm8fGF_JByu-CtR_S0u2m-h3v-A_M5gTwkwj_Vg31cH7ohYzT6Kw72mJuomedi2wPh7p96de9isFHBQPYzVssklyNnj5oRQWDX3yOa488AwpCzoZm4bGUFAsDr_j2w1S"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-500 border-2 border-[#1c2023] rounded-full"></div>
+</div>
+<div class="min-w-0">
+<p class="text-sm font-bold text-slate-100 truncate">Selena Yalçın</p>
+<p class="text-[11px] text-slate-400 truncate">Sohbet Ediyor</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-3 flex items-center gap-3">
+<div class="w-12 h-12 rounded bg-indigo-500 flex items-center justify-center text-white">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">sports_esports</span>
+</div>
+<div class="min-w-0">
+<p class="text-xs font-bold text-slate-200 truncate">League of Legends</p>
+<p class="text-[10px] text-slate-500">2 saat boyunca</p>
+</div>
+</div>
+</div>
+<!-- Activity Card 2 -->
+<div class="bg-surface-container rounded-xl p-4 border border-slate-700/20 hover:bg-surface-container-high transition-colors group cursor-pointer">
+<div class="flex items-start gap-3 mb-3">
+<div class="relative flex-shrink-0">
+<img class="w-8 h-8 rounded-full" data-alt="friend portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByG_e36e2OxfAflOiTRx_1Ky4xsNjJyBCiIQeeNJ2tPJYjho97cM6Fm0vd7Uz9Yop1GKlnmMBIlAlvXXn8_VdFsvhER1V1qXfznFwoV5K3RL44YJS_vX_RZhrg8dan1QzJOaS5VgQIDBoSX3qUbQ8PP_TWlaurfiCuH2Yt_G4nEo1yubAjLRfhJ_jWQzpmnmJi6fsM_VTxzLSeaXJefXNwhiXxFK2PMKKuAXG5Wxdav-oZUSzN63XBzRumMRYS-RgyU1XQv7qM6Pkt"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-yellow-500 border-2 border-[#1c2023] rounded-full"></div>
+</div>
+<div class="min-w-0">
+<p class="text-sm font-bold text-slate-100 truncate">Caner Demir</p>
+<p class="text-[11px] text-slate-400 truncate">Dinliyor</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-3 flex items-center gap-3">
+<div class="w-12 h-12 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="abstract colorful music album art cover with fluid shapes and neon highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9TarVnqvBBq4HuXy34Kimqglx93pXYdd3BMTnwUdsg0FO4HwVKjx_lSmltHgtR2RaNvETJKNTkV2kpSGwSZrwsVz4YnMAEOzP2oM5iMZSQaOZGmuINNPUKwj-PvuwUeIZXdtz3I9aNR9OdSyNw4HMisoB-j4cl4BcqIZMIZJ295qICCvPujTVoNqUjvpSBKpblLPanwEE4sw7o4nmUqX9dQzBeeNqcynuVH_iUXkDPkxt6yY7K8RSHdtj8qxubipcjVJJjN4xdrPp"/>
+</div>
+<div class="min-w-0">
+<p class="text-xs font-bold text-slate-200 truncate">After Hours</p>
+<p class="text-[10px] text-slate-500">The Weeknd</p>
+</div>
+</div>
+</div>
+<!-- Help Info -->
+<div class="mt-4 px-4 py-6 text-center border-t border-slate-800/30">
+<h4 class="text-sm font-bold text-slate-300 mb-1">Şimdilik sessiz...</h4>
+<p class="text-xs text-slate-500 leading-relaxed">Arkadaşların oynamaya veya bir sesli kanala katılmaya başladığında, burada görünecekler!</p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Mobile Bottom Nav (Suppressed as per rules for desktop layout but available for responsive pivot) -->
+<div class="md:hidden fixed bottom-0 left-0 w-full bg-slate-950 border-t border-slate-800/20 px-6 py-3 flex justify-between items-center z-50">
+<button class="text-slate-100"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat_bubble</span></button>
+<button class="text-slate-400"><span class="material-symbols-outlined">people</span></button>
+<button class="text-slate-400"><span class="material-symbols-outlined">explore</span></button>
+<button class="text-slate-400"><span class="material-symbols-outlined">notifications</span></button>
+<button class="w-8 h-8 rounded-full overflow-hidden border border-slate-700">
+<img class="w-full h-full object-cover" data-alt="user portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9pU-nhaUQUGbqI2FQLf8iAV_HcupCSPhmuADc_fPqdAZ8OPwPT_D-P__q0BCSxeNGdphSKZxGv81vNVc75ryzSKQNiK0DNP1f8BdRytC-i4NWzsOrE6-4goEgMZgrI4GwmEreHzcTuXkuF6RmcCASz1QnUUjakiOCoaKVd9ieclMjVrIWW9_bv2NjMcnU7Eh1XoaUe7gmt4Q6MvDFolgmf-RfqoO2hUgeWI_lcQZv4B7q9xVW1TlE583EyLM6YQWs0tEEdafNnqqo"/>
+</button>
+</div>
+</body></html>

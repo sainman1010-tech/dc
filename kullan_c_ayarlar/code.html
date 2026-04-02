@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-surface": "#e0e3e7",
+            "tertiary-container": "#bd29e0",
+            "primary-fixed": "#e0e0ff",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "surface": "#101417",
+            "surface-container": "#1c2023",
+            "inverse-primary": "#3f4cda",
+            "on-tertiary-fixed": "#340041",
+            "surface-bright": "#363a3d",
+            "on-primary-fixed-variant": "#222fc2",
+            "on-tertiary-fixed-variant": "#790094",
+            "error-container": "#93000a",
+            "on-primary": "#000da4",
+            "tertiary-fixed": "#fdd6ff",
+            "on-primary-fixed": "#000569",
+            "on-surface-variant": "#c6c5d7",
+            "on-tertiary": "#560069",
+            "surface-container-low": "#181c1f",
+            "outline": "#8f8fa0",
+            "on-primary-container": "#fffdff",
+            "secondary-container": "#28418e",
+            "tertiary-fixed-dim": "#f5aeff",
+            "tertiary": "#f5aeff",
+            "on-tertiary-container": "#fffdff",
+            "inverse-on-surface": "#2d3134",
+            "primary-container": "#5865f2",
+            "inverse-surface": "#e0e3e7",
+            "primary": "#bec2ff",
+            "surface-variant": "#313538",
+            "on-secondary-fixed": "#00164f",
+            "secondary": "#b6c4ff",
+            "background": "#101417",
+            "surface-tint": "#bec2ff",
+            "primary-fixed-dim": "#bec2ff",
+            "outline-variant": "#454655",
+            "surface-container-highest": "#313538",
+            "surface-container-lowest": "#0b0f11",
+            "on-background": "#e0e3e7",
+            "surface-dim": "#101417",
+            "surface-container-high": "#262a2d",
+            "on-secondary-container": "#9db2ff",
+            "secondary-fixed": "#dce1ff",
+            "on-secondary": "#092977",
+            "error": "#ffb4ab",
+            "secondary-fixed-dim": "#b6c4ff",
+            "on-secondary-fixed-variant": "#28418e"
+          },
+          fontFamily: {
+            "headline": ["Be Vietnam Pro"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    .thin-scrollbar::-webkit-scrollbar {
+      width: 4px;
+    }
+    .thin-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .thin-scrollbar::-webkit-scrollbar-thumb {
+      background: #1c2023;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- Main Settings Overlay Shell -->
+<div class="flex h-screen w-full overflow-hidden">
+<!-- Left Sidebar: Settings Categories -->
+<!-- Applying style_shell_layout logic from SideNavBar JSON with modifications for secondary settings context -->
+<aside class="w-64 md:w-72 bg-surface-container flex flex-col h-full z-40 border-r border-outline-variant/10">
+<div class="flex-1 overflow-y-auto thin-scrollbar pt-14 pb-8 px-4">
+<!-- Section: Kullanıcı Ayarları -->
+<div class="mb-6">
+<h3 class="text-xs font-headline font-bold text-outline uppercase tracking-widest px-2 mb-2">Kullanıcı Ayarları</h3>
+<nav class="space-y-0.5">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-surface-container-highest text-on-surface font-semibold group transition-all" href="#">
+<span class="text-on-surface">Hesabım</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 hover:text-on-surface transition-all" href="#">
+<span>Profil</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 hover:text-on-surface transition-all" href="#">
+<span>Gizlilik &amp; Güvenlik</span>
+</a>
+</nav>
+</div>
+<!-- Section: Uygulama Ayarları -->
+<div class="mb-6">
+<h3 class="text-xs font-headline font-bold text-outline uppercase tracking-widest px-2 mb-2">Uygulama Ayarları</h3>
+<nav class="space-y-0.5">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 hover:text-on-surface transition-all" href="#">
+<span>Görünüm</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 hover:text-on-surface transition-all" href="#">
+<span>Ses &amp; Görüntü</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 hover:text-on-surface transition-all" href="#">
+<span>Bildirimler</span>
+</a>
+</nav>
+</div>
+<!-- Section: Faturalandırma Ayarları -->
+<div class="mb-6">
+<h3 class="text-xs font-headline font-bold text-outline uppercase tracking-widest px-2 mb-2">Faturalandırma Ayarları</h3>
+<nav class="space-y-0.5">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 hover:text-on-surface transition-all" href="#">
+<span class="material-symbols-outlined text-tertiary text-lg" data-icon="nitro">diamond</span>
+<span>Nitro</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 hover:text-on-surface transition-all" href="#">
+<span>Sunucu Takviyesi</span>
+</a>
+</nav>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/10">
+<button class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-error hover:bg-error-container/20 transition-all">
+<span class="font-semibold">Çıkış Yap</span>
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Main Content Area: Hesabım -->
+<main class="flex-1 bg-surface-container-lowest overflow-y-auto thin-scrollbar relative">
+<!-- Close Button -->
+<div class="absolute top-12 right-12 z-50">
+<button class="flex flex-col items-center gap-1 group">
+<div class="w-9 h-9 rounded-full border-2 border-outline/30 flex items-center justify-center group-hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface" data-icon="close">close</span>
+</div>
+<span class="text-[10px] font-bold text-outline uppercase group-hover:text-on-surface">ESC</span>
+</button>
+</div>
+<div class="max-w-3xl mx-auto pt-14 pb-20 px-6">
+<header class="mb-8">
+<h1 class="text-2xl font-headline font-extrabold text-on-surface tracking-tight">Hesabım</h1>
+</header>
+<!-- Profile Card -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-2xl mb-10 border border-outline-variant/5">
+<!-- Banner -->
+<div class="h-24 w-full bg-primary-container relative">
+<div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1614850523296-d8c1af93d400?q=80&amp;w=1000&amp;auto=format&amp;fit=crop')] bg-cover bg-center" data-alt="abstract flowing blue and purple liquid background with soft ethereal glow and artistic digital texture"></div>
+</div>
+<div class="px-4 pb-4 flex flex-col md:flex-row md:items-end gap-4 -mt-10">
+<div class="relative inline-block">
+<div class="w-24 h-24 rounded-full border-[6px] border-surface-container-low overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="portrait of a young man with friendly expression against a clean professional background soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD07Csgzfa7u3M75FcZjCnQI-NBXd1637kCvYYew76CWmJW12NBp2Usw1LvvAT8iMI9EwfrnGvg6WWX92-Nsefzzojq_UrVdBwP13jGWAao1u9sl_VbsPCtYNKgE5fhzrUIKQt-NYXq0t8qKz2psghKkFrDeIw3CZUvfFcYqQl3Ip-eSOeaY-yqgR9DO9pKFRbLY4ml30A5ff5IHAUK7Qu2vPEC9jVYyGo4s0GYrQ7c4h48eVLBxL320DS1N6sqGrFkbvSRXRFIE_i4"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 bg-surface-container-low rounded-full flex items-center justify-center">
+<div class="w-4 h-4 bg-green-500 rounded-full border-2 border-surface-container-low"></div>
+</div>
+</div>
+<div class="flex-1 pb-2">
+<h2 class="text-xl font-headline font-bold text-on-surface">atölye_ustası</h2>
+<p class="text-sm text-outline">Geliştirici &amp; Tasarımcı</p>
+</div>
+<div class="pb-2">
+<button class="bg-primary-container text-white px-4 py-2 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity shadow-lg shadow-primary-container/20">
+                Profil Görünümünü Düzenle
+              </button>
+</div>
+</div>
+<!-- Account Details Grid -->
+<div class="m-4 bg-surface-container rounded-lg p-4 space-y-4">
+<!-- Username Row -->
+<div class="flex items-center justify-between">
+<div>
+<p class="text-[10px] font-bold text-outline uppercase tracking-wider mb-0.5">Kullanıcı Adı</p>
+<p class="text-on-surface font-medium">atölye_ustası<span class="text-outline font-normal">#1234</span></p>
+</div>
+<button class="bg-surface-container-highest text-on-surface px-4 py-1.5 rounded-md text-sm font-semibold hover:bg-surface-bright transition-colors">Düzenle</button>
+</div>
+<!-- Email Row -->
+<div class="flex items-center justify-between">
+<div>
+<p class="text-[10px] font-bold text-outline uppercase tracking-wider mb-0.5">E-posta</p>
+<p class="text-on-surface font-medium">at****@gmail.com</p>
+</div>
+<button class="bg-surface-container-highest text-on-surface px-4 py-1.5 rounded-md text-sm font-semibold hover:bg-surface-bright transition-colors">Düzenle</button>
+</div>
+<!-- Phone Row -->
+<div class="flex items-center justify-between">
+<div>
+<p class="text-[10px] font-bold text-outline uppercase tracking-wider mb-0.5">Telefon Numarası</p>
+<p class="text-on-surface font-medium">*********45</p>
+</div>
+<button class="bg-surface-container-highest text-on-surface px-4 py-1.5 rounded-md text-sm font-semibold hover:bg-surface-bright transition-colors">Düzenle</button>
+</div>
+</div>
+</div>
+<!-- Password and Authentication Section -->
+<section class="mt-12">
+<h2 class="text-lg font-headline font-bold text-on-surface mb-6">Şifre ve Güvenlik</h2>
+<button class="bg-primary-container text-white px-6 py-2.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity mb-8">
+            Şifreyi Değiştir
+          </button>
+<!-- 2FA Box -->
+<div class="bg-surface-container-low border border-outline-variant/10 rounded-xl p-6">
+<div class="flex items-start gap-4">
+<div class="bg-secondary-container/20 p-3 rounded-xl">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="lock_open">lock_open</span>
+</div>
+<div class="flex-1">
+<h3 class="text-on-surface font-bold mb-2">İki Aşamalı Doğrulama</h3>
+<p class="text-outline text-sm leading-relaxed mb-6">
+                  Hesabına her giriş yaptığında e-posta adresine veya telefonuna gelen bir kodla güvenliğini artır. Bu özellik hesabını yetkisiz erişimlere karşı korumaya yardımcı olur.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary-container text-white px-5 py-2 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity">
+                    İki Aşamalı Doğrulamayı Etkinleştir
+                  </button>
+<button class="bg-surface-container-highest text-on-surface px-5 py-2 rounded-lg font-semibold text-sm hover:bg-surface-bright transition-colors">
+                    Daha Fazla Bilgi
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Account Deletion -->
+<section class="mt-16 pt-8 border-t border-outline-variant/10">
+<h2 class="text-[10px] font-bold text-outline uppercase tracking-widest mb-4">Hesap Kaldırma</h2>
+<p class="text-sm text-outline mb-4 italic">Hesabını devre dışı bırakmak mı yoksa tamamen silmek mi istiyorsun?</p>
+<div class="flex flex-wrap gap-4">
+<button class="border border-error text-error px-5 py-2 rounded-lg font-semibold text-sm hover:bg-error/5 transition-colors">
+              Hesabı Devre Dışı Bırak
+            </button>
+<button class="bg-error text-on-error-container px-5 py-2 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity">
+              Hesabı Sil
+            </button>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

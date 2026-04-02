@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-container": "#28418e",
+              "inverse-primary": "#3f4cda",
+              "secondary-fixed": "#dce1ff",
+              "outline-variant": "#454655",
+              "on-tertiary-fixed-variant": "#790094",
+              "on-background": "#e0e3e7",
+              "surface-container-low": "#181c1f",
+              "error-container": "#93000a",
+              "on-tertiary": "#560069",
+              "on-tertiary-fixed": "#340041",
+              "tertiary": "#f5aeff",
+              "surface-container-highest": "#313538",
+              "tertiary-fixed": "#fdd6ff",
+              "tertiary-container": "#bd29e0",
+              "surface-tint": "#bec2ff",
+              "surface-container-high": "#262a2d",
+              "outline": "#8f8fa0",
+              "surface-dim": "#101417",
+              "on-secondary-fixed-variant": "#28418e",
+              "on-primary-fixed-variant": "#222fc2",
+              "on-tertiary-container": "#fffdff",
+              "surface-container-lowest": "#0b0f11",
+              "on-secondary-fixed": "#00164f",
+              "on-secondary": "#092977",
+              "primary": "#bec2ff",
+              "on-error": "#690005",
+              "on-surface": "#e0e3e7",
+              "surface-container": "#1c2023",
+              "error": "#ffb4ab",
+              "surface-bright": "#363a3d",
+              "secondary-fixed-dim": "#b6c4ff",
+              "primary-container": "#5865f2",
+              "on-surface-variant": "#c6c5d7",
+              "tertiary-fixed-dim": "#f5aeff",
+              "on-primary-fixed": "#000569",
+              "inverse-on-surface": "#2d3134",
+              "secondary": "#b6c4ff",
+              "on-secondary-container": "#9db2ff",
+              "surface-variant": "#313538",
+              "on-primary": "#000da4",
+              "background": "#101417",
+              "on-primary-container": "#fffdff",
+              "on-error-container": "#ffdad6",
+              "primary-fixed-dim": "#bec2ff",
+              "surface": "#101417",
+              "inverse-surface": "#e0e3e7",
+              "primary-fixed": "#e0e0ff"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #313538;
+        border-radius: 10px;
+      }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- SideNavBar Shell -->
+<aside class="fixed left-0 top-0 h-full z-40 bg-slate-900 dark:bg-[#0B0C10] h-screen w-64 flex flex-col border-r-0 shadow-2xl font-be-vietnam-pro font-medium tracking-tight">
+<div class="p-6 flex flex-col gap-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-container to-tertiary-container flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+<div>
+<h1 class="text-xl font-bold text-white leading-tight">Dijital Atölye</h1>
+<p class="text-xs text-slate-400">Yönetici Paneli</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 p-3 text-slate-400 hover:text-white transition-colors mx-2 hover:bg-slate-800/50 rounded-lg group" href="#">
+<span class="material-symbols-outlined transition-transform group-active:scale-95" data-icon="dashboard">dashboard</span>
+<span>Sunucu Paneli</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-400 hover:text-white transition-colors mx-2 hover:bg-slate-800/50 rounded-lg group" href="#">
+<span class="material-symbols-outlined transition-transform group-active:scale-95" data-icon="gavel">gavel</span>
+<span>Kurallar</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-400 hover:text-white transition-colors mx-2 hover:bg-slate-800/50 rounded-lg group" href="#">
+<span class="material-symbols-outlined transition-transform group-active:scale-95" data-icon="history_edu">history_edu</span>
+<span>Denetim Kaydı</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-400 hover:text-white transition-colors mx-2 hover:bg-slate-800/50 rounded-lg group" href="#">
+<span class="material-symbols-outlined transition-transform group-active:scale-95" data-icon="shield_lock">shield_lock</span>
+<span>Güvenlik</span>
+</a>
+<a class="bg-[#5865F2] text-white rounded-lg mx-2 flex items-center gap-3 p-3 transition-all duration-200 ease-in-out shadow-lg shadow-[#5865F2]/20" href="#">
+<span class="material-symbols-outlined" data-icon="rocket_launch" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<span>Takviyeler</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-400 hover:text-white transition-colors mx-2 hover:bg-slate-800/50 rounded-lg group" href="#">
+<span class="material-symbols-outlined transition-transform group-active:scale-95" data-icon="settings">settings</span>
+<span>Ayarlar</span>
+</a>
+</nav>
+</div>
+<div class="mt-auto p-4">
+<button class="w-full py-3 px-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-semibold transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="person_add">person_add</span>
+                Üye Davet Et
+            </button>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-64 min-h-screen relative overflow-x-hidden">
+<!-- TopNavBar Shell -->
+<header class="w-full h-16 sticky top-0 z-30 bg-slate-900/80 dark:bg-[#0F111A]/80 backdrop-blur-md border-b border-white/5 shadow-sm flex items-center justify-between px-6 font-be-vietnam-pro font-semibold">
+<div class="flex items-center gap-8">
+<span class="text-lg font-black tracking-widest text-white uppercase">Dijital Atölye</span>
+<nav class="hidden md:flex gap-6">
+<a class="text-slate-300 hover:text-white transition-all active:scale-95" href="#">Genel</a>
+<a class="text-slate-300 hover:text-white transition-all active:scale-95" href="#">Duyurular</a>
+<a class="text-slate-300 hover:text-white transition-all active:scale-95" href="#">Moderatör</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative group">
+<input class="bg-surface-container-lowest border-none rounded-full py-1.5 pl-10 pr-4 text-sm focus:ring-1 focus:ring-primary-container w-48 transition-all focus:w-64" placeholder="Ara..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-lg">search</span>
+</div>
+<button class="text-slate-300 hover:text-white transition-all active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-slate-300 hover:text-white transition-all active:scale-95">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-slate-700 overflow-hidden border border-white/10">
+<img alt="Kullanıcı Profili" class="w-full h-full object-cover" data-alt="close-up portrait of a digital artist with colorful studio lighting and artistic flair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4ZgI-z9zkBQ4WvBjV9iA3won6gS69nVmUA-n6k-SbvrHfCqD8Brl5t_qK16YRu_F_PMX9qeh35E9iosUVWwLSqGCPtcTc1PDPb6p2noNtDPOhg7iNdeBZrU8BrtP4Z9FCF7lsTG2-p9KfZxn2qZtqSNcaRi5lhaCvKtIUWHwPQUkvBJxRwfKBcNLEnUo-3pUXP4YFgWQdquENIuLBz0dPUuwEt5adM9nDXsrvGzfuE6_r__qNu482fHtYfccduQLRi2zknsacID9C"/>
+</div>
+</div>
+</header>
+<!-- Content Area: Server Boost Screen -->
+<div class="max-w-6xl mx-auto p-8">
+<!-- Hero Section with Level Visuals -->
+<section class="relative overflow-hidden rounded-[2rem] bg-surface-container-low mb-12 p-10 flex flex-col md:flex-row items-center gap-12 shadow-2xl border border-white/5">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary-container rounded-full blur-[120px]"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-tertiary-container rounded-full blur-[120px]"></div>
+</div>
+<div class="flex-1 z-10 text-center md:text-left">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-container/10 border border-primary-container/20 text-primary-container text-sm font-bold mb-4">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+                        Sunucu Takviyesi
+                    </div>
+<h2 class="text-5xl font-black font-headline text-white leading-tight mb-4 tracking-tight">Dijital Atölye'yi <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-tertiary">Zirveye Taşı</span></h2>
+<p class="text-on-surface-variant text-lg max-w-lg mb-8 leading-relaxed">Topluluğumuza özel avantajlar kazandırmak ve sunucu kalitesini artırmak için takviye yapın. Her seviye yeni ayrıcalıklar getirir.</p>
+<button class="px-8 py-4 bg-primary-container hover:bg-primary-container/90 text-white rounded-2xl font-bold text-lg shadow-xl shadow-primary-container/30 transition-all active:scale-95 flex items-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+                        Sunucuyu Takviye Et
+                    </button>
+</div>
+<div class="flex-1 relative z-10 flex justify-center">
+<div class="relative group">
+<!-- Level visual mockup -->
+<div class="w-72 h-72 rounded-[3rem] bg-gradient-to-tr from-slate-800 to-slate-900 border border-white/10 shadow-3xl flex flex-col items-center justify-center p-8 text-center rotate-3 group-hover:rotate-0 transition-transform duration-500">
+<div class="w-24 h-24 mb-6 relative">
+<div class="absolute inset-0 bg-primary-container/20 rounded-full blur-2xl animate-pulse"></div>
+<img alt="Level Icon" class="w-full h-full object-contain relative z-10" data-alt="high quality 3d render of a glowing purple discord nitro boost crystal icon with magical particles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEQODBr1M7zpy-O4_oP_ANb0IRb68Dn5EumRb9nwN3urc2xeXpQgkiYL4Xk856dxQFglUV55y42qc3UhjBNjMohOj_PT7SQeonWLstCtDEbEofh9vbK0zkwUvvlB_xX39cCeFEcgZSAdrEBiAsFmgPYkpkV8l9o_dd_K0uGNDowcVU5udxj-kNJ2hWGQ6JvPeYSe6a4Klh4euReYwZc-FKZLrXD8AQY4hu_AqARj2dYIFje9ikJXGK53eRvcAiyTk_zR7DZFhZSgwR"/>
+</div>
+<span class="text-3xl font-black text-white mb-1">Seviye 2</span>
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Mevcut Seviye</span>
+</div>
+<!-- Floating elements -->
+<div class="absolute -top-4 -left-4 w-16 h-16 bg-surface-container-high rounded-2xl border border-white/10 shadow-xl flex items-center justify-center -rotate-12">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="font-variation-settings: 'FILL' 1;">mood</span>
+</div>
+<div class="absolute -bottom-6 -right-6 w-20 h-20 bg-surface-container-high rounded-2xl border border-white/10 shadow-xl flex items-center justify-center rotate-12">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">graphic_eq</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Progress Bar Section -->
+<section class="mb-16">
+<div class="flex items-center justify-between mb-8 px-4">
+<div class="flex flex-col">
+<h3 class="text-2xl font-bold text-white font-headline">Takviye İlerlemesi</h3>
+<p class="text-on-surface-variant">Seviye 3'e ulaşmak için 7 takviye daha gerekiyor</p>
+</div>
+<div class="text-right">
+<span class="text-sm font-bold text-white opacity-50 uppercase tracking-widest">Toplam Takviye</span>
+<div class="text-4xl font-black text-primary">8 / 15</div>
+</div>
+</div>
+<div class="relative pt-10 pb-6 px-4">
+<!-- Progress Line Background -->
+<div class="absolute top-1/2 left-0 w-full h-2 bg-surface-container-highest rounded-full -translate-y-1/2"></div>
+<!-- Active Progress Line -->
+<div class="absolute top-1/2 left-0 w-[53%] h-2 bg-gradient-to-r from-primary to-tertiary rounded-full -translate-y-1/2 shadow-[0_0_15px_rgba(190,194,255,0.4)]"></div>
+<!-- Milestones -->
+<div class="relative z-10 flex justify-between items-center w-full">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-primary border-4 border-surface-container-low shadow-lg mb-4"></div>
+<span class="font-bold text-white">Başlangıç</span>
+<span class="text-xs text-on-surface-variant">0 Takviye</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-primary border-4 border-surface-container-low shadow-lg mb-4"></div>
+<span class="font-bold text-white">Seviye 1</span>
+<span class="text-xs text-on-surface-variant">2 Takviye</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-container to-tertiary-container flex items-center justify-center border-4 border-surface-container-low shadow-xl mb-4 -mt-2">
+<span class="material-symbols-outlined text-white text-xl" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<span class="font-black text-white text-lg">Seviye 2</span>
+<span class="text-xs text-primary font-bold">TAMAMLANDI</span>
+</div>
+<div class="flex flex-col items-center opacity-40">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest border-4 border-surface-container-low mb-4"></div>
+<span class="font-bold text-white">Seviye 3</span>
+<span class="text-xs text-on-surface-variant">15 Takviye</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Breakdown Bento Grid -->
+<section class="mb-20">
+<div class="flex items-end justify-between mb-10">
+<h3 class="text-3xl font-black font-headline text-white tracking-tight">Avantajlar ve Ayrıcalıklar</h3>
+<div class="flex gap-2">
+<span class="px-4 py-2 rounded-full bg-surface-container-high text-xs font-bold text-white/60">TÜMÜ</span>
+<span class="px-4 py-2 rounded-full bg-primary-container text-xs font-bold text-white">SEVİYE 2</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Feature Card 1 -->
+<div class="p-8 rounded-[2rem] bg-surface-container-high border border-white/5 hover:border-primary/20 transition-all group">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">emoji_emotions</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-3">+50 Özel Emoji Yuvası</h4>
+<p class="text-on-surface-variant leading-relaxed">Topluluğunuzun kendini ifade etmesi için daha fazla alan açın. Toplamda 150 emoji!</p>
+<div class="mt-6 pt-6 border-t border-white/5 flex items-center gap-2 text-xs font-bold text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                            Etkinleştirildi
+                        </div>
+</div>
+<!-- Feature Card 2 -->
+<div class="p-8 rounded-[2rem] bg-surface-container-high border border-white/5 hover:border-primary/20 transition-all group">
+<div class="w-14 h-14 rounded-2xl bg-tertiary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="font-variation-settings: 'FILL' 1;">high_quality</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-3">1080p 60fps Yayın</h4>
+<p class="text-on-surface-variant leading-relaxed">Tüm üyeler için yüksek çözünürlüklü ve akıcı ekran paylaşımı imkanı sağlayın.</p>
+<div class="mt-6 pt-6 border-t border-white/5 flex items-center gap-2 text-xs font-bold text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                            Etkinleştirildi
+                        </div>
+</div>
+<!-- Feature Card 3 (Level 3 Teaser) -->
+<div class="p-8 rounded-[2rem] bg-surface-container-low border border-white/5 border-dashed relative overflow-hidden group">
+<div class="absolute top-4 right-4 bg-tertiary-container/20 text-tertiary-fixed text-[10px] font-black px-2 py-1 rounded uppercase tracking-tighter">Kilitli</div>
+<div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white/30 text-3xl">link</span>
+</div>
+<h4 class="text-xl font-bold text-white/50 mb-3">Özel Davet Bağlantısı</h4>
+<p class="text-on-surface-variant/50 leading-relaxed">Sunucunuz için akılda kalıcı, özel bir URL oluşturun. Örn: discord.gg/atölye</p>
+<div class="mt-6 pt-6 border-t border-white/5 flex items-center gap-2 text-xs font-bold text-white/20 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">lock</span>
+                            Seviye 3 Gerekli
+                        </div>
+</div>
+<!-- Row 2 -->
+<div class="md:col-span-2 p-8 rounded-[2rem] bg-gradient-to-br from-surface-container-high to-surface-container-low border border-white/5 flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<div class="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">surround_sound</span>
+</div>
+<h4 class="text-2xl font-bold text-white mb-3">384Kbps Ses Kalitesi</h4>
+<p class="text-on-surface-variant leading-relaxed">Ses kanallarında stüdyo kalitesinde iletişim. Kristal netliğinde bir deneyim için en yüksek bit hızı.</p>
+</div>
+<div class="w-full md:w-48 aspect-square rounded-2xl bg-surface-container-lowest overflow-hidden border border-white/5">
+<img alt="Audio Quality" class="w-full h-full object-cover opacity-60" data-alt="close-up of professional studio headphones and a microphone with warm atmospheric lighting in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmTR-mwiZxtLtsKNZAYtpj21w53cPg7URgFf_mySZH2BNjzggvXuUd1B1cwbhBAHcdtpxA__MNFuhSD3HY2kbsRGooXR6Fh4RKxucJhREaxg9y0fm7AmhY0Xq02Ukhap3D9mOadgHq5gXaxYS38i_X3NXzShSldvKg-dXTcMg4fckKrCMLqFrBhFns6-BZnjRJ3ZQBCYvCeaD8IWPNaiIkzs7cm6Aw2a1-2t3iBAbq_WRVr6-h2hQ6xqZb1htFtP_2Pb55X1sGEUw8"/>
+</div>
+</div>
+<div class="p-8 rounded-[2rem] bg-surface-container-high border border-white/5 flex flex-col">
+<div class="w-14 h-14 rounded-2xl bg-error-container/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-error text-3xl" style="font-variation-settings: 'FILL' 1;">upload_file</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-3">100MB Dosya Sınırı</h4>
+<p class="text-on-surface-variant leading-relaxed">Daha büyük dosyaları doğrudan sunucunuzda paylaşın.</p>
+<div class="mt-auto pt-6 flex items-center gap-2 text-xs font-bold text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                            Etkinleştirildi
+                        </div>
+</div>
+</div>
+</section>
+<!-- Call to Action Banner -->
+<section class="rounded-[2.5rem] bg-primary-container p-12 text-center relative overflow-hidden shadow-3xl">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+<div class="relative z-10">
+<h3 class="text-4xl font-black font-headline text-white mb-4">Topluluğun Kahramanı Ol</h3>
+<p class="text-on-primary-container/80 text-xl max-w-2xl mx-auto mb-10 font-medium">Takviye yaparak sunucumuza destek olan herkese özel "Sunucu Takviyecisi" rolü ve ismi yanında parlayan bir rozet verilir.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto px-12 py-5 bg-white text-primary-container hover:bg-slate-50 rounded-2xl font-black text-xl shadow-2xl transition-all active:scale-95 flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+                            Hemen Takviye Yap
+                        </button>
+<button class="w-full sm:w-auto px-12 py-5 bg-primary-container border-2 border-white/20 text-white hover:bg-white/10 rounded-2xl font-bold text-xl transition-all active:scale-95">
+                            Daha Fazla Bilgi
+                        </button>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Decoration -->
+<footer class="mt-20 border-t border-white/5 py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6 opacity-40">
+<div class="flex items-center gap-4">
+<span class="text-lg font-black tracking-widest text-white">DİJİTAL ATÖLYE</span>
+<span class="w-1 h-1 rounded-full bg-white"></span>
+<p class="text-sm">Tüm Hakları Saklıdır © 2024</p>
+</div>
+<div class="flex gap-8 text-sm font-semibold">
+<a class="hover:text-white" href="#">Destek</a>
+<a class="hover:text-white" href="#">Şartlar</a>
+<a class="hover:text-white" href="#">Gizlilik</a>
+</div>
+</footer>
+</main>
+</body></html>

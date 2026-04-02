@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#f5aeff",
+              "primary-fixed-dim": "#bec2ff",
+              "outline-variant": "#454655",
+              "on-tertiary": "#560069",
+              "surface-tint": "#bec2ff",
+              "on-surface": "#e0e3e7",
+              "background": "#101417",
+              "surface-bright": "#363a3d",
+              "on-error": "#690005",
+              "on-background": "#e0e3e7",
+              "primary-fixed": "#e0e0ff",
+              "primary": "#bec2ff",
+              "inverse-primary": "#3f4cda",
+              "surface-container-highest": "#313538",
+              "secondary-fixed": "#dce1ff",
+              "on-primary-container": "#fffdff",
+              "on-error-container": "#ffdad6",
+              "inverse-on-surface": "#2d3134",
+              "outline": "#8f8fa0",
+              "tertiary-container": "#bd29e0",
+              "surface-container-low": "#181c1f",
+              "on-primary-fixed": "#000569",
+              "secondary": "#b6c4ff",
+              "surface-container-lowest": "#0b0f11",
+              "on-surface-variant": "#c6c5d7",
+              "inverse-surface": "#e0e3e7",
+              "on-secondary-fixed-variant": "#28418e",
+              "on-secondary": "#092977",
+              "surface-dim": "#101417",
+              "on-tertiary-fixed-variant": "#790094",
+              "surface-bright": "#363a3d",
+              "surface-container": "#1c2023",
+              "surface": "#101417",
+              "on-secondary-container": "#9db2ff",
+              "surface-container-high": "#262a2d",
+              "secondary-fixed-dim": "#b6c4ff",
+              "on-secondary-fixed": "#00164f",
+              "on-primary-fixed-variant": "#222fc2",
+              "error-container": "#93000a",
+              "error": "#ffb4ab",
+              "primary-container": "#5865f2",
+              "tertiary": "#f5aeff",
+              "tertiary-fixed": "#fdd6ff",
+              "on-tertiary-fixed": "#340041",
+              "on-primary": "#000da4"
+            },
+            fontFamily: {
+              "headline": ["Be Vietnam Pro"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .speaking-ring {
+            box-shadow: 0 0 0 4px #22c55e;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #313538;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 overflow-hidden h-screen flex">
+<!-- SideNavBar (Server Selection) -->
+<nav class="fixed left-0 top-0 h-full flex flex-col items-center py-4 z-50 bg-slate-950/90 backdrop-blur-xl rounded-r-2xl h-screen w-20 shadow-2xl shadow-black/40">
+<div class="mb-4 group cursor-pointer relative">
+<div class="absolute -left-3 top-1/2 -translate-y-1/2 w-2 h-8 bg-white rounded-r-full scale-0 group-hover:scale-100 transition-transform"></div>
+<div class="w-12 h-12 bg-[#5865F2] text-white rounded-2xl flex items-center justify-center scale-110 shadow-lg shadow-primary-container/20">
+<span class="material-symbols-outlined text-2xl" data-icon="terminal">terminal</span>
+</div>
+</div>
+<div class="w-8 h-[2px] bg-outline-variant/30 mb-4"></div>
+<div class="flex flex-col gap-3 overflow-y-auto custom-scrollbar flex-1 items-center w-full px-2">
+<!-- Active Server -->
+<div class="group relative cursor-pointer">
+<div class="absolute -left-4 top-1/2 -translate-y-1/2 w-2 h-10 bg-white rounded-r-full transition-all duration-300"></div>
+<div class="w-12 h-12 bg-slate-800 text-slate-400 rounded-2xl flex items-center justify-center hover:rounded-2xl hover:bg-[#5865F2] hover:text-white transition-all duration-300">
+<img class="w-full h-full rounded-[inherit] object-cover" data-alt="vibrant abstract digital art profile icon for a creative gaming community server" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJkK_QsMXruyclZyEK2WU3Sku2hepu4nRl7DsBgP_FQB3jc1C16BWOOaE5BcDRsti0c9QL8o-NKtZ_Sp4S7CAHQJkAzHsOeG6zg2oSVbnFG0ZCOOW87Ucdb9kiVwdv9SLKcVEiqdo3E3GrOGbF0QDiIHUAHXlgcSpw1iV5q34-_tpssbybSEdkDln_y2kiQHtiLXJLnzGATbabfiAtfy3_oiK8DkwhCWcUlwRFW2ny5LqFVJrndT7IEeUounu7nWvlKvgovnNmvb5Z"/>
+</div>
+</div>
+<div class="group relative cursor-pointer">
+<div class="absolute -left-4 top-1/2 -translate-y-1/2 w-2 h-2 group-hover:h-6 bg-white rounded-r-full transition-all duration-300"></div>
+<div class="w-12 h-12 bg-slate-800 text-slate-400 rounded-[2rem] flex items-center justify-center hover:rounded-2xl hover:bg-[#5865F2] hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="sports_esports">sports_esports</span>
+</div>
+</div>
+<div class="group relative cursor-pointer">
+<div class="absolute -left-4 top-1/2 -translate-y-1/2 w-2 h-2 group-hover:h-6 bg-white rounded-r-full transition-all duration-300"></div>
+<div class="w-12 h-12 bg-slate-800 text-slate-400 rounded-[2rem] flex items-center justify-center hover:rounded-2xl hover:bg-[#5865F2] hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+</div>
+</div>
+<div class="group relative cursor-pointer">
+<div class="absolute -left-4 top-1/2 -translate-y-1/2 w-2 h-2 group-hover:h-6 bg-white rounded-r-full transition-all duration-300"></div>
+<div class="w-12 h-12 bg-slate-800 text-slate-400 rounded-[2rem] flex items-center justify-center hover:rounded-2xl hover:bg-[#5865F2] hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="music_note">music_note</span>
+</div>
+</div>
+</div>
+<button class="mt-4 w-12 h-12 bg-slate-800 text-emerald-500 rounded-[2rem] flex items-center justify-center hover:bg-emerald-500 hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</nav>
+<!-- Sidebar: Channel List -->
+<aside class="ml-20 w-64 bg-surface-container-low flex flex-col h-full z-40">
+<header class="h-12 px-4 flex items-center justify-between shadow-sm border-b border-white/5 bg-slate-900/80 backdrop-blur-md">
+<h1 class="font-headline font-bold text-slate-100 text-base truncate">Dijital Atölye</h1>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" data-icon="expand_more">expand_more</span>
+</header>
+<div class="flex-1 overflow-y-auto custom-scrollbar py-4 px-2 space-y-4">
+<!-- Voice Channels Group -->
+<div>
+<div class="flex items-center px-2 mb-2 text-on-surface-variant/60 text-xs font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="expand_more">expand_more</span>
+                    SES KANALLARI
+                </div>
+<div class="space-y-[2px]">
+<a class="group flex items-center px-2 py-1.5 rounded-lg text-on-surface bg-surface-container-high/50 border-l-2 border-primary-container" href="#">
+<span class="material-symbols-outlined text-xl mr-2 text-on-surface-variant" data-icon="volume_up">volume_up</span>
+<span class="text-sm font-medium">Genel Ses</span>
+</a>
+<a class="group flex items-center px-2 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="#">
+<span class="material-symbols-outlined text-xl mr-2" data-icon="volume_up">volume_up</span>
+<span class="text-sm font-medium">Oyun Odası 1</span>
+</a>
+<a class="group flex items-center px-2 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="#">
+<span class="material-symbols-outlined text-xl mr-2" data-icon="volume_up">volume_up</span>
+<span class="text-sm font-medium">Müzik Dinleme</span>
+</a>
+</div>
+</div>
+<!-- Text Channels Group -->
+<div>
+<div class="flex items-center px-2 mb-2 text-on-surface-variant/60 text-xs font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="chevron_right">chevron_right</span>
+                    METİN KANALLARI
+                </div>
+<div class="space-y-[2px]">
+<a class="group flex items-center px-2 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="#">
+<span class="material-symbols-outlined text-xl mr-2" data-icon="tag">tag</span>
+<span class="text-sm font-medium">duyurular</span>
+</a>
+<a class="group flex items-center px-2 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-highest transition-colors" href="#">
+<span class="material-symbols-outlined text-xl mr-2" data-icon="tag">tag</span>
+<span class="text-sm font-medium">sohbet</span>
+</a>
+</div>
+</div>
+</div>
+<!-- User Profile (Bottom of Sidebar) -->
+<div class="bg-surface-container-lowest p-2 flex items-center gap-2 border-t border-white/5">
+<div class="relative">
+<img class="w-8 h-8 rounded-full" data-alt="close up of a stylish young male avatar with a minimalist digital background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRggrmzm6gYcZD8fkccjF_TOLyEQdq3RDVvol57oXIuhYGTDATkRNsaLB-_1QyLI9cr0-afB9QRcORmZFbbL283HtCTZThHHmHYCUDbltmog9-rfM6vvbYGMGoQT6HEcNpPhqFUQelqfi0lX2oVVPthB4VZCINKzYykvYmsS-f3Yy2RTTFMOp2bde7JS_FwTlD-TH9FDjkhP5OHM-KIf8MXVSTlMEDcJLXv4DGdQIuJM1HHyelif3_FYsq-RBI8H80gZJi1x830frB"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-surface-container-lowest rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-xs font-bold truncate">NexusEditor</p>
+<p class="text-[10px] text-on-surface-variant truncate">#1240</p>
+</div>
+<div class="flex gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-surface-container-highest text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="mic">mic</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-surface-container-highest text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="headset">headset</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-surface-container-highest text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="settings">settings</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Main Content: Voice Grid -->
+<main class="flex-1 relative flex flex-col bg-surface overflow-hidden">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center h-12 px-4 w-full bg-slate-900/80 backdrop-blur-md border-b border-white/5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="volume_up">volume_up</span>
+<h2 class="font-headline font-bold text-slate-100 text-base">Genel Ses</h2>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex gap-1">
+<button class="w-8 h-8 flex items-center justify-center text-slate-400 hover:text-slate-200 transition-colors opacity-80 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="push_pin">push_pin</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center text-slate-400 hover:text-slate-200 transition-colors opacity-80 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="people">people</span>
+</button>
+</div>
+<div class="relative">
+<input class="bg-surface-container-lowest border-none rounded-lg text-sm px-3 py-1 w-48 focus:ring-1 focus:ring-primary-container placeholder:text-on-surface-variant/40" placeholder="Ara" type="text"/>
+</div>
+<button class="w-8 h-8 flex items-center justify-center text-slate-400 hover:text-slate-200 transition-colors opacity-80 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+</div>
+</header>
+<!-- Voice Grid Canvas -->
+<div class="flex-1 p-6 overflow-y-auto custom-scrollbar">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 content-start">
+<!-- Speaking User -->
+<div class="flex flex-col items-center group cursor-pointer">
+<div class="relative mb-3">
+<div class="w-32 h-32 rounded-full overflow-hidden speaking-ring p-1 transition-all">
+<img class="w-full h-full rounded-full object-cover" data-alt="modern vibrant portrait of a gamer with atmospheric neon lighting and soft depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJfoNnOp8D-ctfYW9G8yIbTffDJ65_4QAh6utH3tQdnl79IfNOIT77aMiPYPy2YzeshqF_E5vNcsTHMs4SvNulpKDOMkBeRJ5i4x5dDweEEIZP3s6GJxeaha1AdIxK9zzQzXmHpDVOAGpyI0BVComAxN9IorQl1IRJ9NnnyphbXMS86Mh19PQwd33gESXV_a7yvx9SCyTximOR0uuNm3J__7uLkRyIvO-xJ9-x-mgGxHbanSGtyIPTMC6hwIJkld1ibvFjyRelszgb"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 bg-surface-container-high rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-green-500 text-sm" data-icon="mic" data-weight="fill" style="font-variation-settings: 'FILL' 1;">mic</span>
+</div>
+</div>
+<span class="font-semibold text-on-surface">DigitalNomad</span>
+</div>
+<div class="flex flex-col items-center group cursor-pointer">
+<div class="relative mb-3">
+<div class="w-32 h-32 rounded-full overflow-hidden border-2 border-transparent group-hover:border-white/10 transition-all">
+<img class="w-full h-full rounded-full object-cover" data-alt="cool artistic profile picture of a woman with aesthetic studio lighting and clean composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASoRSCoAHvHJsJ2_OpOm-FHSY4wBh6A42jupmuv5TnPcYJa9qCTQsuKxuJRIi5NBGUkmO3dT3JiLHaafp_bZVrADZyMJimBpbBf8_VxO7Cpw_VW9HDQkhr0KMaYGGnsG-kYdeIhKgUXNWhlIGDsvtO95txihZ4_DFQX6QbuOJCi5aEzRQk1KLqgKgrcumJH5kMmFObrVlK-SJlUNcwttUDhYr2sldqLqrGceWHLROSX0L-Gh5hlpFH-C1oa_DXpZhZ8__AJ4K3wLtZ"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 bg-surface-container-high rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="mic">mic</span>
+</div>
+</div>
+<span class="font-semibold text-on-surface-variant group-hover:text-on-surface transition-colors">LunaArt</span>
+</div>
+<!-- User with Screen Share -->
+<div class="flex flex-col items-center group cursor-pointer">
+<div class="relative mb-3">
+<div class="w-32 h-32 rounded-full overflow-hidden border-2 border-transparent group-hover:border-white/10 transition-all">
+<img class="w-full h-full rounded-full object-cover" data-alt="professional portrait of a developer with tech-inspired color palette and shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw0V8gcsnJvZNssdvDdaMfuj8XtZvlOgOjYlG4fDq7dRorCqHRG419M6JkR5fpoblutv1Ho6KOTt8z1F6LGfVJGdLlL9Q3G5rbEZpuAr9ygAEEEDvgZ3ClVLTXy75oK51a61ZPuGReB5apU7iQAsHIngJWddaSbFsoNb8DVSluz6zHel65CawTLSM9Tg85egZKMDDPwEtHNBn7STaZ4ki94bnDLRCgKRUb_rRORs0zbbGFN9hwrcIl82hDcEccjpSh4-3Tado0JLGM"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 bg-primary-container rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white text-[14px]" data-icon="screen_share">screen_share</span>
+</div>
+</div>
+<span class="font-semibold text-on-surface-variant group-hover:text-on-surface transition-colors flex items-center gap-1">
+                        DevOps_Dan
+                        <span class="bg-primary-container text-[8px] px-1 rounded-sm text-white">LIVE</span>
+</span>
+</div>
+<div class="flex flex-col items-center group cursor-pointer">
+<div class="relative mb-3">
+<div class="w-32 h-32 rounded-full overflow-hidden border-2 border-transparent group-hover:border-white/10 transition-all">
+<img class="w-full h-full rounded-full object-cover" data-alt="stylized male avatar with modern trendy clothing and atmospheric background lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH9Biv2ISZJfpZItZkHaHJtGvrCGYHT7WjUcKO-hLuLQePqtnxkHvDSQxyje3QwaMcwW7QrDIKawzK1mX8cNk1f8aAgn8nnasvuVpNbyAcr61KPWcq3ht0tK31iTp9wuwWHgnsUesswowiBJNgb60exG17aLRILzb2yQVqF3BGzO-jl_Ouiczd4Lz4wZO0PxXy8r6NpOYsgoVLSy_T8-ULEUnFB3Zj4C7XrvCbvb522NCYnU0hXdIdhMt8xqVEBcXeSqaL0EkC0esy"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 bg-surface-container-high rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-error text-sm" data-icon="mic_off" data-weight="fill" style="font-variation-settings: 'FILL' 1;">mic_off</span>
+</div>
+</div>
+<span class="font-semibold text-on-surface-variant group-hover:text-on-surface transition-colors">SilentKnight</span>
+</div>
+<div class="flex flex-col items-center group cursor-pointer">
+<div class="relative mb-3">
+<div class="w-32 h-32 rounded-full overflow-hidden border-2 border-transparent group-hover:border-white/10 transition-all">
+<img class="w-full h-full rounded-full object-cover" data-alt="vivid abstract artistic profile representation with cool blue and purple tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS7r66kzzP9P5VB_ez4nUvDjRXOtezc5dZKLI-65M18ArXxTzTs2-RJV9hCQzR-qRDGrnsdpldDFGaCgyerGkl9JSQG1xvU0eVPCJxjLVtfcKWK4TQhnuFOFIGoUdZemObTPeUFzQjuNeRKVPqkUKAXT-OpqUEKXYYuIkBH0taCOBKVCI0TcljYLLaVeu7irOFkaugXs3UZVlefdiBT5oxUXe89_uXn3ed96LFSCYXF2RyTbnkFhK9QLR-oyMQrXFtHwi9ulx3Gipb"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 bg-surface-container-high rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="mic">mic</span>
+</div>
+</div>
+<span class="font-semibold text-on-surface-variant group-hover:text-on-surface transition-colors">EchoVoid</span>
+</div>
+<div class="flex flex-col items-center group cursor-pointer">
+<div class="relative mb-3">
+<div class="w-32 h-32 rounded-full overflow-hidden border-2 border-transparent group-hover:border-white/10 transition-all">
+<img class="w-full h-full rounded-full object-cover" data-alt="creative female avatar with soft focus background and professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT6qwto8dtvvFZz4TVnz7Y_6ofHIHp38PO465Bl3e7z_cWDn174ibXBdhD2Idyu-EnYDHMelw18DPnvK37GU04GIKy-QErGOsl5XedGX6o1gGqHKeFPmS3VfgouH-8At3qMTAzm-OFJgB8ajsRp_ipMushduI0t3E99FLRDdgQ1rJ2NDNsgMYHcvwQjmNBtG5GgR5tb-DA8L37L7J0oNHha2iB8X4bsSb34hHKzyHzSsMMRpNdqesE0YmgLQPmol7q9OBaSkXsCKKQ"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 bg-surface-container-high rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-error text-sm" data-icon="headset_off" data-weight="fill" style="font-variation-settings: 'FILL' 1;">headset_off</span>
+</div>
+</div>
+<span class="font-semibold text-on-surface-variant group-hover:text-on-surface transition-colors">Deaf_Ghost</span>
+</div>
+</div>
+</div>
+<!-- BottomNavBar (Controls) -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 flex gap-4 px-6 py-3 z-50 w-fit bg-slate-950/95 rounded-t-3xl border-t border-white/10 shadow-[0_-10px_30px_rgba(0,0,0,0.5)]">
+<button class="flex flex-col items-center gap-1 group">
+<div class="bg-slate-800 text-slate-300 rounded-full p-3 hover:bg-slate-700 transition-all scale-110 active:scale-90">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+</div>
+<span class="font-inter text-[10px] font-medium text-white">Unmute</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<div class="bg-slate-800 text-slate-300 rounded-full p-3 hover:bg-slate-700 transition-all scale-110 active:scale-90">
+<span class="material-symbols-outlined" data-icon="headset">headset</span>
+</div>
+<span class="font-inter text-[10px] font-medium text-white">Deafen</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<div class="bg-slate-800 text-slate-300 rounded-full p-3 hover:bg-slate-700 transition-all scale-110 active:scale-90">
+<span class="material-symbols-outlined" data-icon="screen_share">screen_share</span>
+</div>
+<span class="font-inter text-[10px] font-medium text-white">Share</span>
+</button>
+<button class="flex flex-col items-center gap-1 group">
+<div class="bg-red-500 text-white rounded-full p-3 hover:bg-red-600 transition-all scale-110 active:scale-90 shadow-lg shadow-red-500/20">
+<span class="material-symbols-outlined" data-icon="call_end">call_end</span>
+</div>
+<span class="font-inter text-[10px] font-medium text-white">End</span>
+</button>
+</nav>
+</main>
+<!-- Right Sidebar: Member List -->
+<aside class="w-64 bg-surface-container-low border-l border-white/5 flex flex-col h-full z-40">
+<header class="h-12 px-4 flex items-center border-b border-white/5 bg-slate-900/80 backdrop-blur-md">
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Üyeler — 12</span>
+</header>
+<div class="flex-1 overflow-y-auto custom-scrollbar p-3 space-y-4">
+<!-- Roles -->
+<div>
+<h3 class="px-2 mb-2 text-[10px] font-bold text-on-surface-variant/60 uppercase">YÖNETİCİ — 1</h3>
+<div class="flex items-center gap-2 p-2 rounded-lg hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="relative">
+<img class="w-8 h-8 rounded-full border-2 border-primary-container" data-alt="professional male avatar with sophisticated lighting and high-end digital aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvGz50DxW5B_TCsXLZftgGQjj2FdYrfFNNx68HD4aQiIs7z43DI66urIMGoRAHk5vvFzUbk64z4WO-WbA4Z4VapbNqSJB08uXLtPwBq7Sr9ugOvgxc41Pih07P1CI3aydgCbAs6vvozKJPuq5jXe1C4J9PI0jM7IbTP0E-V4XbSEaGjR_juLJYb5iaicmy2l4aELlbL--xJOCwZZK_IB4E-_IJQ_MuOQn_GPxxf6LYLtOryoxXoruWU8lfBKEnlQ8hpQjuqm9k3IZL"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-500 border-2 border-surface-container-low rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-bold text-primary truncate">NexusEditor</p>
+<p class="text-[10px] text-on-surface-variant truncate">Playing Visual Studio Code</p>
+</div>
+</div>
+</div>
+<div>
+<h3 class="px-2 mb-2 text-[10px] font-bold text-on-surface-variant/60 uppercase">ÇEVRİMİÇİ — 5</h3>
+<div class="space-y-1">
+<div class="flex items-center gap-2 p-2 rounded-lg hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="relative">
+<img class="w-8 h-8 rounded-full" data-alt="stylized user portrait with vibrant color accents and modern digital style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInuaKtvtR9pLM_mLkhkMCWhO6fCVSCnscSSn0VWaW5sGD1SvSgaexqB2Kwhwl4F2KZmiGlRB07doSQpOah9dADLw_1G-_akTRBkWS155XuzvqL4ms8x6uDrhfLyQrTNswTBdOLne70CfqDdPYsHPEL5c6n1GSzVADCc6PzHXQeUsCYPlsEjU0UlZ5D7Z7gzp92dhQx7vKxV0Hx2MIM0nc1Qhqm5L2gfn0QZpqkMAjVpAU8SHiEdS-U45xRE6dvc8NifVAJlYXaOQV"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-500 border-2 border-surface-container-low rounded-full"></div>
+</div>
+<p class="text-sm font-medium text-on-surface-variant truncate group-hover:text-on-surface">DigitalNomad</p>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="relative">
+<img class="w-8 h-8 rounded-full" data-alt="modern avatar with subtle lighting and clean minimal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClyheOYG3BRghuZnKM6Nfc-J2xapFgGQJocR9rLFio06H7LdwuZoAmxAeVsBw69PUqe0B7yx7LpIMtImYGUIv32oym11XZGyxAzrL4BwVa8orbmbyBdgc2ZbYHKkanG6d24cyXH01uAFnyhRl4n-RaN6zoxI7W31F2zJ37LLsPkPys652lCqCsy9t-i65aqfKTUFlbxTuddtpGItoG5P0EIYs8Ku3A3bz8jO_ZJh3NC4lV-e2hbXLKp6AfmbboP6T3L8SOX9A6SHAg"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-500 border-2 border-surface-container-low rounded-full"></div>
+</div>
+<p class="text-sm font-medium text-on-surface-variant truncate group-hover:text-on-surface">DevOps_Dan</p>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg hover:bg-surface-container-highest transition-colors cursor-pointer group opacity-60">
+<div class="relative">
+<img class="w-8 h-8 rounded-full" data-alt="artistic female avatar with professional studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUfE7zB3Ce_49DUs1mMja-yLjmlxG-l7zBy-iHqeo-y-Y_kgT7Nui3DivQPXRFRDHh2fMJ7oUQA3aZkF5zpwvHrayxz_fF_ARaqS6qYk4VJlP14uvkk5hG7WXFU59WdVdLQvA7fM2fj7btIFBdbFHQfkUSWqz8_A7g9A1e-p_xnCu8-r1So9vXLPSiWZNZ71KafD1Q5aF6FucDuS4IuO1hNi97Z_sedQIhMez3H4_sUkeq1yK2xofno7LpQ-zLGp9d-PrJt9y4WxeM"/>
+<div class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-yellow-500 border-2 border-surface-container-low rounded-full"></div>
+</div>
+<p class="text-sm font-medium text-on-surface-variant truncate group-hover:text-on-surface">LunaArt</p>
+</div>
+</div>
+</div>
+<div>
+<h3 class="px-2 mb-2 text-[10px] font-bold text-on-surface-variant/60 uppercase">ÇEVRİMDIŞI — 6</h3>
+<div class="space-y-1 grayscale opacity-40">
+<div class="flex items-center gap-2 p-2 rounded-lg cursor-not-allowed">
+<img class="w-8 h-8 rounded-full" data-alt="minimalist grayscale avatar icon for offline user state" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDqpllrmLJxdJpcuN03GIyrpd6EvQQxKipIcGnEM0ttL8WO2mtXhgbhW9MSYHph37Md_QCr8-fKMGy8l3YyM6oJ3nqA2i9tDD8DBpVKiPt87QtEC_hBiqMzqTERM_i9_Vs7k6EPHDOD9bLrnqa05kFGa4bo2QQI8dhvatxucqFuBAjjRu5q7nQVFge0VeEUHm-aBhpJtEs9lad1kLxMwR4xJVXjyktOHybmmLiaG-3Nr-Y51KX4Frx96tmIIi2J3e9KC25mU6jTHoV"/>
+<p class="text-sm font-medium text-on-surface-variant truncate">NightWatcher</p>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg cursor-not-allowed">
+<img class="w-8 h-8 rounded-full" data-alt="minimalist grayscale avatar icon for offline user state" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaMQqEL1jW2MeNte9mc7O2zp635I0OIEgalfzYoDp8BptA7_xu-VGtEGoTYJlgWSn2y9yBAgmQkKMXns1xsxt7wcnuD81dBDbN3pSvcImfHGMCuKDCKBcTQfQouBbPLEgrFkJLTU6qv8jbkbzrWx9lxZRo6MBxhdc60wCU7riEEhuVbhNPNkmqO8SxJ0FVOboolNoX74uJFkdmgi4DDxIcGr-odeCoO-8jJlKLPNnqEJMhz0yYjCgnax5z-qULgfvQM-niM3bxgaDe"/>
+<p class="text-sm font-medium text-on-surface-variant truncate">CaffeineAddict</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</body></html>
